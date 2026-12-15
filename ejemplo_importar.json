@@ -1,0 +1,48 @@
+{
+  "categoria": "Politica Agraria",
+  "subcategoria": "PAC",
+  "test": [
+    {
+      "pregunta": "¿En que año entro en vigor la ultima reforma de la PAC?",
+      "opciones": ["2020", "2021", "2023", "2025"],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuantos pilares tiene la PAC?",
+      "opciones": ["1", "2", "3", "4"],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cual de los siguientes NO es un objetivo de la PAC?",
+      "opciones": [
+        "Garantizar la seguridad alimentaria",
+        "Estabilizar los mercados",
+        "Regular el comercio internacional de armas",
+        "Asegurar un nivel de vida equitativo a los agricultores"
+      ],
+      "correcta": 2
+    }
+  ],
+  "flashcards": [
+    {
+      "frente": "¿Que es el Primer Pilar de la PAC?",
+      "reverso": "Pagos directos a agricultores y medidas de mercado, financiados por el FEAGA"
+    },
+    {
+      "frente": "¿Que es el Segundo Pilar de la PAC?",
+      "reverso": "Desarrollo rural, financiado por el FEADER, con cofinanciacion nacional"
+    },
+    {
+      "frente": "¿Que son los eco-esquemas?",
+      "reverso": "Pagos voluntarios del Primer Pilar que recompensan practicas agricolas beneficiosas para el medio ambiente y el clima"
+    }
+  ],
+  "desarrollo": [
+    {
+      "pregunta": "Explica las principales diferencias entre el Primer y Segundo Pilar de la PAC, incluyendo sus fuentes de financiacion y objetivos."
+    },
+    {
+      "pregunta": "Describe que son los eco-esquemas y como se integran en la nueva PAC 2023-2027."
+    }
+  ]
+}
