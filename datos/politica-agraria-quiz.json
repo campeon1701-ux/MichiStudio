@@ -1,0 +1,2328 @@
+	
+0	
+categoria	"Politica Agraria"
+subcategoria	"Commodities y Futuros"
+test	
+0	
+pregunta	"De los siguientes productos, ¿cuál NO es una commodity?"
+opciones	
+0	"Vino"
+1	"Algodón"
+2	"Café"
+3	"Azúcar"
+correcta	0
+1	
+pregunta	"El tabaco (hoja) es una commodity. ¿Cotiza en mercados de futuros?"
+opciones	
+0	"Sí, en ICE Futures"
+1	"Sí, en la EEX"
+2	"No, se comercializa mediante contratos bilaterales directos"
+3	"Sí, en Euronext"
+correcta	2
+2	
+pregunta	"¿En qué mercado de futuros cotizan el café y el cacao?"
+opciones	
+0	"Euronext"
+1	"ICE Futures (Nueva York)"
+2	"CME de Chicago"
+3	"EEX de Leipzig"
+correcta	1
+3	
+pregunta	"¿Existe un mercado de futuros para el vacuno en la UE?"
+opciones	
+0	"Sí, en CME de Chicago"
+1	"No, pero los cebaderos pueden cubrirse con futuros de maíz/trigo en Euronext"
+2	"Sí, en Euronext"
+3	"No, y no hay ningún instrumento de cobertura"
+correcta	1
+4	
+pregunta	"La almendra y el pistacho se consideran commodities. ¿Dónde se fija su precio de referencia?"
+opciones	
+0	"No tienen precio de referencia"
+1	"California (EE.UU.)"
+2	"Bolsa de Londres"
+3	"Euronext (París)"
+correcta	1
+5	
+pregunta	"¿Cuál de estos productos NO es una commodity?"
+opciones	
+0	"Arroz índica"
+1	"Algodón"
+2	"Aceite de oliva"
+3	"Cacao"
+correcta	2
+6	
+pregunta	"¿Qué producto cotiza en la EEX (European Energy Exchange)?"
+opciones	
+0	"Algodón"
+1	"Café"
+2	"Derechos de emisión de CO₂"
+3	"Cereales"
+correcta	2
+7	
+pregunta	"¿Qué índice internacional mide el precio del algodón?"
+opciones	
+0	"Baltic Dry Index"
+1	"CRB Index"
+2	"S&P GSCI"
+3	"Cotlook A Index"
+correcta	3
+8	
+pregunta	"¿La miel es una commodity estándar?"
+opciones	
+0	"No, no es una commodity estándar ni cotiza en futuros"
+1	"Sí, cotiza en CME"
+2	"Sí, cotiza en Euronext"
+3	"Sí, cotiza en ICE Futures"
+correcta	0
+9	
+pregunta	"¿Dónde cotizan los cereales en Europa?"
+opciones	
+0	"Euronext"
+1	"CME de Chicago"
+2	"ICE Futures"
+3	"EEX"
+correcta	0
+10	
+pregunta	"¿Qué diferencia hay entre un contrato de futuros y una opción?"
+opciones	
+0	"El futuro obliga a ambas partes; la opción da un derecho, no una obligación"
+1	"Son lo mismo pero con distinto nombre"
+2	"Los futuros son solo para materias primas, las opciones para todo"
+3	"Las opciones son más caras que los futuros"
+correcta	0
+11	
+pregunta	"¿Qué es una opción 'put'?"
+opciones	
+0	"Derecho a vender a un precio determinado"
+1	"Obligación de comprar"
+2	"Obligación de vender"
+3	"Derecho a comprar a un precio determinado"
+correcta	0
+12	
+pregunta	"¿Qué es la financiarización de los mercados de materias primas?"
+opciones	
+0	"La entrada masiva de inversores financieros que especulan con precios de commodities"
+1	"El uso de criptomonedas en la agricultura"
+2	"La privatización de los mercados públicos"
+3	"La creación de bancos agrícolas"
+correcta	0
+13	
+pregunta	"El azúcar es una commodity. ¿De qué se obtiene el azúcar en España?"
+opciones	
+0	"Mezcla de remolacha y caña"
+1	"Caña de azúcar"
+2	"Maíz (jarabe de alta fructosa)"
+3	"100% de remolacha azucarera"
+correcta	3
+14	
+pregunta	"¿Con qué fibra sintética compite directamente el algodón?"
+opciones	
+0	"Rayón"
+1	"Elastano"
+2	"Nailon"
+3	"Poliéster"
+correcta	3
+15	
+pregunta	"El café tiene dos grandes tipos comerciales. ¿Cuáles son?"
+opciones	
+0	"Arábica y Robusta"
+1	"Verde y Tostado"
+2	"Lavado y Natural"
+3	"Orgánico y Convencional"
+correcta	0
+16	
+pregunta	"¿Qué tipo de precio se usa como referencia en el comercio internacional de café?"
+opciones	
+0	"Precio a puerta de fábrica"
+1	"Precio CIF (coste, seguro y flete)"
+2	"Precio FOB exclusivamente"
+3	"Precio ex-works"
+correcta	1
+17	
+pregunta	"El arroz tiene un mercado internacional muy peculiar. ¿Por qué?"
+opciones	
+0	"Se comercializa exclusivamente en futuros"
+1	"Es un 'mercado fino': solo el 11% de la producción mundial cruza una frontera"
+2	"Solo lo exportan 3 países"
+3	"Es el cereal más comercializado del mundo"
+correcta	1
+18	
+pregunta	"¿Cuál de estos NO cotiza en mercados de futuros?"
+opciones	
+0	"Algodón"
+1	"Cereales"
+2	"Miel"
+3	"Café"
+correcta	2
+19	
+pregunta	"¿Qué país domina las exportaciones mundiales de arroz?"
+opciones	
+0	"Tailandia (~18,3%)"
+1	"China (~22,5%)"
+2	"Vietnam (~12,6%)"
+3	"India (~30,8%)"
+correcta	3
+20	
+pregunta	"El vacuno congelado se considera commodity. ¿Y el vacuno fresco?"
+opciones	
+0	"Ninguno es commodity"
+1	"Solo el de importación es commodity"
+2	"El fresco es más diferenciado (razas, origen, maduración)"
+3	"Ambos son commodities iguales"
+correcta	2
+21	
+pregunta	"¿Qué tipo de arroz se comercializa internacionalmente como commodity?"
+opciones	
+0	"Japónica (grano redondo)"
+1	"Índica (grano largo)"
+2	"Arroz Bomba"
+3	"Arroz salvaje"
+correcta	1
+flashcards	
+0	
+frente	"De los siguientes productos, ¿cuál NO es una commodity?"
+reverso	"Vino. El vino es un producto diferenciado, no una commodity. Solo el 15% tiene DOP. Algodón, café y azúcar sí son commodities."
+1	
+frente	"El tabaco (hoja) es una commodity. ¿Cotiza en mercados de futuros?"
+reverso	"No, se comercializa mediante contratos bilaterales directos. El tabaco es commodity pero NO cotiza en futuros. Se comercializa mediante contratos bilaterales con transformadoras (en España, CETARSA)."
+2	
+frente	"¿En qué mercado de futuros cotizan el café y el cacao?"
+reverso	"ICE Futures (Nueva York). Café (arábica y robusta) y cacao cotizan en ICE Futures. Los cereales en Euronext. CO₂ en EEX."
+3	
+frente	"¿Existe un mercado de futuros para el vacuno en la UE?"
+reverso	"No, pero los cebaderos pueden cubrirse con futuros de maíz/trigo en Euronext. En la UE NO hay futuros para vacuno. Los cebaderos pueden cubrir costes de alimentación con futuros de maíz y trigo en Euronext."
+4	
+frente	"La almendra y el pistacho se consideran commodities. ¿Dónde se fija su precio de referencia?"
+reverso	"California (EE.UU.). Almendra y pistacho se referencian al precio de California, que domina el mercado mundial."
+5	
+frente	"¿Cuál de estos productos NO es una commodity?"
+reverso	"Aceite de oliva. El aceite de oliva es diferenciado con múltiples DOPs. No es commodity. El arroz índica, algodón y cacao sí lo son."
+6	
+frente	"¿Qué producto cotiza en la EEX (European Energy Exchange)?"
+reverso	"Derechos de emisión de CO₂. Los derechos de CO₂ del ETS europeo cotizan en la EEX en Leipzig. Cereales en Euronext, café y algodón en ICE."
+7	
+frente	"¿Qué índice internacional mide el precio del algodón?"
+reverso	"Cotlook A Index. El Cotlook A Index es el índice de referencia para el precio internacional del algodón. Cotiza en ICE Futures."
+8	
+frente	"¿La miel es una commodity estándar?"
+reverso	"No, no es una commodity estándar ni cotiza en futuros. La miel NO es una commodity estándar. No tiene mercado de futuros. Se comercializa en mercados fragmentados con mucha variabilidad."
+9	
+frente	"¿Dónde cotizan los cereales en Europa?"
+reverso	"Euronext. Los cereales (trigo, maíz, etc.) cotizan en Euronext. CME es el mercado americano. ICE es para café/cacao/algodón."
+10	
+frente	"¿Qué diferencia hay entre un contrato de futuros y una opción?"
+reverso	"El futuro obliga a ambas partes; la opción da un derecho, no una obligación. Un contrato de futuros obliga a comprar/vender. Una opción da el derecho (pero no la obligación) a hacerlo. Las opciones pueden ser call (compra) o put (venta)."
+11	
+frente	"¿Qué es una opción 'put'?"
+reverso	"Derecho a vender a un precio determinado. Una opción put da derecho a VENDER a un precio pactado. Una call da derecho a COMPRAR. Los futuros obligan, las opciones no."
+12	
+frente	"¿Qué es la financiarización de los mercados de materias primas?"
+reverso	"La entrada masiva de inversores financieros que especulan con precios de commodities. La financiarización es la entrada de inversores financieros (fondos, especuladores) en mercados de commodities agrícolas, amplificando la volatilidad de precios."
+13	
+frente	"El azúcar es una commodity. ¿De qué se obtiene el azúcar en España?"
+reverso	"100% de remolacha azucarera. En España el azúcar se obtiene 100% de remolacha azucarera. Las dos empresas principales son AB Azucarera Iberia y ACOR."
+14	
+frente	"¿Con qué fibra sintética compite directamente el algodón?"
+reverso	"Poliéster. El algodón compite directamente con el poliéster, que es más barato de producir. Esta competencia presiona el precio internacional del algodón."
+15	
+frente	"El café tiene dos grandes tipos comerciales. ¿Cuáles son?"
+reverso	"Arábica y Robusta. Los dos tipos son Arábica (más fino, 60% del mercado) y Robusta (más fuerte, 40%). Ambos cotizan en ICE Futures pero como contratos distintos."
+16	
+frente	"¿Qué tipo de precio se usa como referencia en el comercio internacional de café?"
+reverso	"Precio CIF (coste, seguro y flete). El comercio internacional de commodities agrícolas como el café usa habitualmente precios CIF (Cost, Insurance and Freight)."
+17	
+frente	"El arroz tiene un mercado internacional muy peculiar. ¿Por qué?"
+reverso	"Es un 'mercado fino': solo el 11% de la producción mundial cruza una frontera. Solo el 11% del arroz mundial se comercializa internacionalmente (mercado fino), lo que lo hace muy sensible a perturbaciones y muy volátil."
+18	
+frente	"¿Cuál de estos NO cotiza en mercados de futuros?"
+reverso	"Miel. La miel no tiene mercado de futuros. Algodón cotiza en ICE, café en ICE y cereales en Euronext."
+19	
+frente	"¿Qué país domina las exportaciones mundiales de arroz?"
+reverso	"India (~30,8%). India domina con ~30,8% de las exportaciones mundiales de arroz. Cuando India restringe exportaciones, el mercado se desestabiliza por su naturaleza 'fina'."
+20	
+frente	"El vacuno congelado se considera commodity. ¿Y el vacuno fresco?"
+reverso	"El fresco es más diferenciado (razas, origen, maduración). El vacuno congelado es más homogéneo (commodity). El fresco tiene más diferenciación por raza, origen, maduración, corte."
+21	
+frente	"¿Qué tipo de arroz se comercializa internacionalmente como commodity?"
+reverso	"Índica (grano largo). El arroz índica (grano largo) es la commodity internacional. El japónica (como el Bomba de Calasparra) es más premium y diferenciado."
+desarrollo	[]
+1	
+categoria	"Politica Agraria"
+subcategoria	"Interprofesionales"
+test	
+0	
+pregunta	"¿Cuántas interprofesionales tiene el sector porcino español?"
+opciones	
+0	"Dos: INTERPORC (capa blanca) y ASICI (ibérico)"
+1	"Una: INTERPORC"
+2	"Ninguna"
+3	"Tres: una por región"
+correcta	0
+1	
+pregunta	"INTERMIEL es la interprofesional de la miel. ¿Qué particularidad tiene?"
+opciones	
+0	"Solo cubre miel ecológica"
+1	"Nunca llegó a funcionar realmente (no despegó)"
+2	"Es la más antigua de España"
+3	"Fue absorbida por otra"
+correcta	1
+2	
+pregunta	"¿Tiene España interprofesional del café o del cacao?"
+opciones	
+0	"Sí, una para cada uno"
+1	"No, porque España no tiene producción primaria"
+2	"Sí, una conjunta"
+3	"No, pero está en creación"
+correcta	1
+3	
+pregunta	"¿Cuál es la interprofesional del vino que cubre toda España?"
+opciones	
+0	"OIPVR"
+1	"OIV"
+2	"OIVCLM"
+3	"OIVE"
+correcta	3
+4	
+pregunta	"¿Qué sector tiene a ESPALGODÓN como interprofesional?"
+opciones	
+0	"Azúcar"
+1	"Arroz"
+2	"Tabaco"
+3	"Algodón"
+correcta	3
+5	
+pregunta	"¿Cuál de estos sectores NO tiene interprofesional?"
+opciones	
+0	"Azúcar"
+1	"Porcino"
+2	"Vino"
+3	"Aceite de oliva"
+correcta	0
+6	
+pregunta	"¿Cómo se llama la interprofesional del vacuno de carne?"
+opciones	
+0	"INTERPORC"
+1	"INVAC"
+2	"PROVACUNO"
+3	"ASICI"
+correcta	2
+7	
+pregunta	"¿Qué es la OIV?"
+opciones	
+0	"Interprofesional del vino de España"
+1	"Observatorio del vino en Italia"
+2	"Organización Internacional de la Viña y el Vino (organismo global)"
+3	"Interprofesional del vino de Francia"
+correcta	2
+8	
+pregunta	"OIPVR y OIVCLM son interprofesionales regionales del vino. ¿A qué regiones pertenecen?"
+opciones	
+0	"Rioja y Cataluña"
+1	"Priorat y Castilla-La Mancha"
+2	"Rioja y Castilla-La Mancha respectivamente"
+3	"Ribera del Duero y Castilla-La Mancha"
+correcta	2
+9	
+pregunta	"¿Cuál es la cooperativa más importante del algodón español?"
+opciones	
+0	"COALSA"
+1	"CETARSA"
+2	"COALSE"
+3	"ACOR"
+correcta	0
+10	
+pregunta	"¿Qué diferencia hay entre INTERPORC y ASICI?"
+opciones	
+0	"Son lo mismo con distinto nombre"
+1	"INTERPORC es ibérico, ASICI es capa blanca"
+2	"INTERPORC es capa blanca (intensivo), ASICI es ibérico (extensivo)"
+3	"Uno es de porcino y otro de avicultura"
+correcta	2
+11	
+pregunta	"¿Tiene el sector tabacalero una interprofesional en España?"
+opciones	
+0	"No"
+1	"Sí, CETARSA actúa como tal"
+2	"Sí, INTERTABACO"
+3	"Sí, pero solo para tabaco ecológico"
+correcta	0
+12	
+pregunta	"¿Existe una Interprofesional del Aceite de Oliva en España?"
+opciones	
+0	"Solo para aceite ecológico"
+1	"Solo en Andalucía"
+2	"No, el aceite no tiene interprofesional"
+3	"Sí, la Interprofesional del Aceite de Oliva Español"
+correcta	3
+13	
+pregunta	"¿Qué papel cumplen las interprofesionales agroalimentarias?"
+opciones	
+0	"Fijan precios mínimos de venta"
+1	"Reúnen a toda la cadena (producción, transformación, distribución) para autorregulación y promoción"
+2	"Solo representan a los agricultores"
+3	"Son organismos públicos del Ministerio"
+correcta	1
+14	
+pregunta	"¿Cuál de estos es un sector con interprofesional activa y funcional?"
+opciones	
+0	"Porcino (INTERPORC)"
+1	"Tabaco"
+2	"Azúcar"
+3	"Miel (INTERMIEL funciona plenamente)"
+correcta	0
+15	
+pregunta	"¿Qué es la 'extensión de norma' en las interprofesionales?"
+opciones	
+0	"Crear nuevas normas de calidad"
+1	"Ampliar el territorio de actuación"
+2	"Hacer obligatoria para todo el sector una norma acordada dentro de la interprofesional"
+3	"Extender la duración de un acuerdo"
+correcta	2
+16	
+pregunta	"¿Tiene el sector del arroz una interprofesional en España?"
+opciones	
+0	"Sí, la misma que los cereales"
+1	"Sí, INTERARROZ"
+2	"Sí, ARROZSPAN"
+3	"No tiene una interprofesional destacada"
+correcta	3
+flashcards	
+0	
+frente	"¿Cuántas interprofesionales tiene el sector porcino español?"
+reverso	"Dos: INTERPORC (capa blanca) y ASICI (ibérico). El porcino es el único sector con dos interprofesionales: INTERPORC para capa blanca (intensivo) y ASICI para ibérico (extensivo)."
+1	
+frente	"INTERMIEL es la interprofesional de la miel. ¿Qué particularidad tiene?"
+reverso	"Nunca llegó a funcionar realmente (no despegó). INTERMIEL es 'la interprofesional que no despegó'. Se constituyó pero nunca tuvo actividad real."
+2	
+frente	"¿Tiene España interprofesional del café o del cacao?"
+reverso	"No, porque España no tiene producción primaria. España no produce café ni cacao (0% producción primaria), así que no tiene interprofesional. Sí es gigante industrial en transformación."
+3	
+frente	"¿Cuál es la interprofesional del vino que cubre toda España?"
+reverso	"OIVE. OIVE = Interprofesional del Vino de España (todo el territorio). OIV = organismo internacional. OIPVR = Rioja. OIVCLM = Castilla-La Mancha (2026)."
+4	
+frente	"¿Qué sector tiene a ESPALGODÓN como interprofesional?"
+reverso	"Algodón. ESPALGODÓN es la interprofesional del algodón."
+5	
+frente	"¿Cuál de estos sectores NO tiene interprofesional?"
+reverso	"Azúcar. El azúcar NO tiene interprofesional. Vino = OIVE, porcino = INTERPORC+ASICI, aceite = Interprofesional del Aceite de Oliva."
+6	
+frente	"¿Cómo se llama la interprofesional del vacuno de carne?"
+reverso	"PROVACUNO. PROVACUNO es la interprofesional del vacuno de carne en España."
+7	
+frente	"¿Qué es la OIV?"
+reverso	"Organización Internacional de la Viña y el Vino (organismo global). La OIV es un organismo intergubernamental, NO es una interprofesional española. La interprofesional española del vino es OIVE."
+8	
+frente	"OIPVR y OIVCLM son interprofesionales regionales del vino. ¿A qué regiones pertenecen?"
+reverso	"Rioja y Castilla-La Mancha respectivamente. OIPVR es la interprofesional de Rioja. OIVCLM es la de Castilla-La Mancha, creada en 2026."
+9	
+frente	"¿Cuál es la cooperativa más importante del algodón español?"
+reverso	"COALSA. COALSA es la principal cooperativa algodonera de España. ACOR es de azúcar (remolacha). CETARSA es de tabaco."
+10	
+frente	"¿Qué diferencia hay entre INTERPORC y ASICI?"
+reverso	"INTERPORC es capa blanca (intensivo), ASICI es ibérico (extensivo). INTERPORC representa al porcino de capa blanca (80% producción, intensivo). ASICI representa al ibérico (extensivo, dehesa)."
+11	
+frente	"¿Tiene el sector tabacalero una interprofesional en España?"
+reverso	"No. El tabaco no tiene interprofesional en España. CETARSA es una empresa pública de transformación, no una interprofesional."
+12	
+frente	"¿Existe una Interprofesional del Aceite de Oliva en España?"
+reverso	"Sí, la Interprofesional del Aceite de Oliva Español. Sí existe la Interprofesional del Aceite de Oliva Español, que abarca todo el territorio."
+13	
+frente	"¿Qué papel cumplen las interprofesionales agroalimentarias?"
+reverso	"Reúnen a toda la cadena (producción, transformación, distribución) para autorregulación y promoción. Las interprofesionales reúnen a todos los eslabones de la cadena (producción, industria, distribución) para autorregulación, promoción, I+D y extensión de norma."
+14	
+frente	"¿Cuál de estos es un sector con interprofesional activa y funcional?"
+reverso	"Porcino (INTERPORC). INTERPORC es activa y funcional. Azúcar y tabaco no tienen. INTERMIEL se constituyó pero nunca despegó."
+15	
+frente	"¿Qué es la 'extensión de norma' en las interprofesionales?"
+reverso	"Hacer obligatoria para todo el sector una norma acordada dentro de la interprofesional. La extensión de norma permite que un acuerdo aprobado por la interprofesional sea obligatorio para todos los operadores del sector, incluidos los no miembros."
+16	
+frente	"¿Tiene el sector del arroz una interprofesional en España?"
+reverso	"No tiene una interprofesional destacada. El arroz no tiene una interprofesional destacada en las presentaciones del curso, a diferencia de vino (OIVE), porcino (INTERPORC/ASICI) o aceite de oliva."
+desarrollo	[]
+2	
+categoria	"Politica Agraria"
+subcategoria	"Ayudas de la PAC"
+test	
+0	
+pregunta	"¿Qué sector perdió todas sus ayudas específicas con el desacoplamiento total desde 2010?"
+opciones	
+0	"Arroz"
+1	"Tabaco"
+2	"Algodón"
+3	"Vino"
+correcta	1
+1	
+pregunta	"¿Cómo se financian las ayudas al sector de frutas y hortalizas?"
+opciones	
+0	"A través de las OPFH y fondos operativos cofinanciados (ISFyH)"
+1	"Con ayuda asociada directa por hectárea"
+2	"Mediante intervención de precios"
+3	"No reciben ayudas de la PAC"
+correcta	0
+2	
+pregunta	"¿Tiene el sector porcino ayuda asociada de la PAC?"
+opciones	
+0	"Sí, para cebo intensivo"
+1	"Sí, para ambos"
+2	"Sí, para el ibérico"
+3	"No, ninguna ayuda asociada"
+correcta	3
+3	
+pregunta	"¿Qué intervención sectorial tiene el vino en la PAC?"
+opciones	
+0	"Ayuda asociada directa"
+1	"Ninguna"
+2	"Solo ecorrégimen bajo agua"
+3	"La ISV (~202 M€/año)"
+correcta	3
+4	
+pregunta	"El almendro tiene ayuda asociada. ¿Y el pistacho y el nogal?"
+opciones	
+0	"Solo el nogal"
+1	"Sí, los tres por igual"
+2	"Solo el pistacho"
+3	"No, ni pistacho ni nogal tienen"
+correcta	3
+5	
+pregunta	"¿Qué intervención sectorial tiene la miel?"
+opciones	
+0	"Ayuda asociada directa"
+1	"Solo FEADER"
+2	"Nada, no tiene ayudas"
+3	"ISA (Intervención Sectorial Apícola) con FEAGA"
+correcta	3
+6	
+pregunta	"¿Qué son los ecorrégimenes en el PEPAC?"
+opciones	
+0	"Ayudas solo para ecológico certificado"
+1	"Pagos del primer pilar por prácticas ambientales voluntarias"
+2	"Ayudas del segundo pilar obligatorias"
+3	"Sanciones por malas prácticas"
+correcta	1
+7	
+pregunta	"¿Qué es la ABRS?"
+opciones	
+0	"Asociación de Remolacha y Azúcar"
+1	"Acuerdo Bilateral de Reducción de Subsidios"
+2	"Ayuda Biológica para Regiones Sensibles"
+3	"Ayuda Básica a la Renta para la Sostenibilidad (pago desacoplado base)"
+correcta	3
+8	
+pregunta	"¿Cuál es la diferencia entre FEAGA y FEADER?"
+opciones	
+0	"FEAGA es europeo y FEADER es nacional"
+1	"Son lo mismo"
+2	"FEAGA financia el primer pilar (pagos directos y mercados), FEADER el segundo pilar (desarrollo rural)"
+3	"FEAGA solo financia ecológico"
+correcta	2
+9	
+pregunta	"¿Qué es el PEPAC 2023-2027?"
+opciones	
+0	"El Programa Europeo de Producción Agrícola Común"
+1	"Un plan de la OCDE"
+2	"La Política Especial para Pequeños Agricultores"
+3	"El Plan Estratégico de la PAC de España"
+correcta	3
+10	
+pregunta	"El arroz tiene ayuda asociada en el PEPAC. ¿Cuánto recibe aproximadamente por hectárea?"
+opciones	
+0	"~50 €/ha"
+1	"~154 €/ha"
+2	"~500 €/ha"
+3	"~1.000 €/ha"
+correcta	1
+11	
+pregunta	"¿Qué porcentaje de las explotaciones arroceras reciben alguna ayuda de la PAC?"
+opciones	
+0	"25%"
+1	"50%"
+2	"75%"
+3	"99%"
+correcta	3
+12	
+pregunta	"¿Qué es el 'desacoplamiento' en la PAC?"
+opciones	
+0	"Desvincular las ayudas de la producción: se paga por superficie/derechos, no por producir"
+1	"Separar FEAGA y FEADER"
+2	"Vincular las ayudas solo a la producción ecológica"
+3	"Eliminar todas las ayudas"
+correcta	0
+13	
+pregunta	"El algodón tiene un régimen de pago específico en la PAC. ¿Por qué?"
+opciones	
+0	"La UE quiere fomentar su producción"
+1	"Compite con la remolacha azucarera"
+2	"Tiene un pago específico por no estar en el Anexo I del Reg. 1308/2013"
+3	"Es el sector más subvencionado de España"
+correcta	2
+14	
+pregunta	"¿Qué es una OPFH?"
+opciones	
+0	"Organización de Productores de Frutas y Hortalizas"
+1	"Observatorio de Precios de Frutas y Hortalizas"
+2	"Oficina Pública de Fomento Hortícola"
+3	"Organización para Pagos de Hectáreas Frutales"
+correcta	0
+15	
+pregunta	"¿Cuántas OPFH reconocidas tiene España aproximadamente?"
+opciones	
+0	"Solo 10 OP"
+1	"50 OP"
+2	"449 OP y 12 AOP"
+3	"1.000 OP"
+correcta	2
+16	
+pregunta	"¿Cuánto puede cofinanciar la UE del fondo operativo de una OPFH?"
+opciones	
+0	"25% del gasto"
+1	"Máximo el 50% del gasto real"
+2	"No cofinancia, es solo de los socios"
+3	"100% del gasto"
+correcta	1
+17	
+pregunta	"Un programa operativo de OPFH dura entre 3 y 7 años. ¿Cuántas acciones medioambientales mínimas debe incluir?"
+opciones	
+0	"Ninguna obligatoria"
+1	"10 acciones mínimo"
+2	"1 acción"
+3	"≥3 acciones, con ≥15% del gasto en medio ambiente"
+correcta	3
+18	
+pregunta	"¿Qué sector recibe ayuda asociada para vacas nodrizas?"
+opciones	
+0	"Ovino de carne"
+1	"Vacuno de carne (cebo intensivo)"
+2	"Vacuno de carne (cría extensiva)"
+3	"Porcino ibérico"
+correcta	2
+19	
+pregunta	"¿Qué se prevé para la PAC post-2027 en cuanto al presupuesto?"
+opciones	
+0	"Un recorte de más del 20% del presupuesto"
+1	"Que desaparezca por completo"
+2	"Un aumento del 50%"
+3	"Que se mantenga igual"
+correcta	0
+20	
+pregunta	"¿Tiene el aceite de oliva almacenamiento privado financiado por la PAC?"
+opciones	
+0	"Solo el virgen extra"
+1	"Sí, con fondos FEAGA"
+2	"Solo en años de crisis"
+3	"No, no tiene ninguna medida de mercado"
+correcta	1
+21	
+pregunta	"¿Tiene el azúcar almacenamiento privado como herramienta de la PAC?"
+opciones	
+0	"Sí"
+1	"Solo el azúcar ecológico"
+2	"No"
+3	"Solo azúcar de caña"
+correcta	0
+22	
+pregunta	"La ISFyH tiene 19 tipos de intervención para FyH. ¿A través de qué fondo se financia?"
+opciones	
+0	"FEADER"
+1	"Presupuesto nacional exclusivamente"
+2	"Fondos propios de las CCAA"
+3	"FEAGA"
+correcta	3
+23	
+pregunta	"Desde 2027, ¿qué cambio afecta a las retiradas de producto en FyH?"
+opciones	
+0	"Se duplica el límite de retirada"
+1	"Se prohíben totalmente"
+2	"Pasan a ser obligatorias"
+3	"Las retiradas dejarán de ser gratuitas hasta un máx del 10% del volumen"
+correcta	3
+24	
+pregunta	"¿Cuánto tiempo mínimo debe un productor pertenecer a una OPFH?"
+opciones	
+0	"1 año"
+1	"3 años"
+2	"Sin mínimo"
+3	"5 años"
+correcta	1
+25	
+pregunta	"¿Qué ecorrégimen específico puede acogerse el arroz?"
+opciones	
+0	"Ecorrégimen de rotación de cultivos"
+1	"No hay ecorrégimen para arroz"
+2	"Ecorrégimen de manejo del agua (lámina de agua)"
+3	"Ecorrégimen de agricultura de conservación"
+correcta	2
+26	
+pregunta	"¿Qué ecorrégimen promueve el PEPAC para el sector COP?"
+opciones	
+0	"Pastoreo extensivo"
+1	"Cubiertas vegetales en leñosos"
+2	"Rotación de cultivos"
+3	"Bajo agua"
+correcta	2
+27	
+pregunta	"¿Qué es la OCM única?"
+opciones	
+0	"Una oficina de control de mercados"
+1	"Una cooperativa internacional"
+2	"La Organización Común de Mercados (Reg. 1308/2013) que integra la regulación de casi todos los productos agrícolas"
+3	"Un certificado de calidad"
+correcta	2
+28	
+pregunta	"¿Qué sector tiene un régimen de pago específico porque NO está en el Anexo I de la OCM única?"
+opciones	
+0	"Tabaco"
+1	"Arroz"
+2	"Vino"
+3	"Algodón (~1.241 €/ha)"
+correcta	3
+29	
+pregunta	"¿Qué porcentaje de las explotaciones arroceras reciben ayuda de la PAC?"
+opciones	
+0	"50%"
+1	"99%"
+2	"25%"
+3	"75%"
+correcta	1
+30	
+pregunta	"¿Qué significa 'desacoplamiento' en la PAC?"
+opciones	
+0	"Desvincular las ayudas de la producción: se paga por superficie/derechos, no por producir"
+1	"Eliminar todas las ayudas agrarias"
+2	"Separar FEAGA y FEADER"
+3	"Vincular las ayudas solo a la producción ecológica"
+correcta	0
+31	
+pregunta	"¿Qué es una OPFH y cuántas tiene España?"
+opciones	
+0	"Orden de Protección Fitosanitaria: 100"
+1	"Organización de Productores de FyH: 449 OP y 12 AOP"
+2	"Oficina de Pagos: 20 en total"
+3	"Organismo Público de Horticultura: 50"
+correcta	1
+32	
+pregunta	"¿Cuánto tiempo mínimo debe un productor pertenecer a una OPFH?"
+opciones	
+0	"1 año"
+1	"3 años"
+2	"Sin mínimo"
+3	"5 años"
+correcta	1
+33	
+pregunta	"¿Se prevé algún cambio en el presupuesto de la PAC post-2027?"
+opciones	
+0	"Un recorte de más del 20%"
+1	"Un aumento del 50%"
+2	"Se mantendrá igual"
+3	"Desaparecerá por completo"
+correcta	0
+34	
+pregunta	"Desde 2027, ¿qué cambio afecta a las retiradas de producto en FyH?"
+opciones	
+0	"Se duplica el límite"
+1	"Se prohíben totalmente"
+2	"Pasan a ser obligatorias"
+3	"Dejarán de ser gratuitas (máx 10% del volumen)"
+correcta	3
+35	
+pregunta	"¿Qué ecorrégimen específico puede acogerse el arroz?"
+opciones	
+0	"Rotación de cultivos"
+1	"No hay ecorrégimen para arroz"
+2	"Ecorrégimen de manejo del agua (lámina de agua)"
+3	"Agricultura de conservación"
+correcta	2
+flashcards	
+0	
+frente	"¿Qué sector perdió todas sus ayudas específicas con el desacoplamiento total desde 2010?"
+reverso	"Tabaco. El tabaco: desacoplamiento total desde 2010. Desde 2015, tampoco tiene ayuda específica a la calidad."
+1	
+frente	"¿Cómo se financian las ayudas al sector de frutas y hortalizas?"
+reverso	"A través de las OPFH y fondos operativos cofinanciados (ISFyH). FyH usa ISFyH a través de OPFH. Fondos operativos cofinanciados: socios + UE (máx 50%). España: primer perceptor UE (33%)."
+2	
+frente	"¿Tiene el sector porcino ayuda asociada de la PAC?"
+reverso	"No, ninguna ayuda asociada. Porcino NO tiene ayuda asociada. FEADER cubre bienestar animal, inversiones y gestión de purines."
+3	
+frente	"¿Qué intervención sectorial tiene el vino en la PAC?"
+reverso	"La ISV (~202 M€/año). El vino tiene la ISV (Intervención Sectorial Vitivinícola) con ~202,1 M€/año. NO es ayuda asociada."
+4	
+frente	"El almendro tiene ayuda asociada. ¿Y el pistacho y el nogal?"
+reverso	"No, ni pistacho ni nogal tienen. Almendro sí (14 M€), pero pistacho y nogal NO. Los frutos de cáscara se gestionan a través de OPFH."
+5	
+frente	"¿Qué intervención sectorial tiene la miel?"
+reverso	"ISA (Intervención Sectorial Apícola) con FEAGA. La miel tiene la ISA financiada con FEAGA. No es ayuda asociada, es un programa sectorial."
+6	
+frente	"¿Qué son los ecorrégimenes en el PEPAC?"
+reverso	"Pagos del primer pilar por prácticas ambientales voluntarias. Los ecorrégimenes son pagos del primer pilar (FEAGA) por prácticas beneficiosas para clima/medio ambiente, de carácter voluntario para el agricultor."
+7	
+frente	"¿Qué es la ABRS?"
+reverso	"Ayuda Básica a la Renta para la Sostenibilidad (pago desacoplado base). ABRS = Ayuda Básica a la Renta para la Sostenibilidad. Es el pago desacoplado base del PEPAC, sustituyendo al antiguo pago básico."
+8	
+frente	"¿Cuál es la diferencia entre FEAGA y FEADER?"
+reverso	"FEAGA financia el primer pilar (pagos directos y mercados), FEADER el segundo pilar (desarrollo rural). FEAGA = Fondo Europeo Agrícola de Garantía (primer pilar: pagos directos, intervenciones sectoriales). FEADER = Fondo Europeo Agrícola de Desarrollo Rural (segundo pilar)."
+9	
+frente	"¿Qué es el PEPAC 2023-2027?"
+reverso	"El Plan Estratégico de la PAC de España. PEPAC = Plan Estratégico de la PAC de España para 2023-2027. Cada Estado miembro diseña el suyo dentro del marco de la PAC."
+10	
+frente	"El arroz tiene ayuda asociada en el PEPAC. ¿Cuánto recibe aproximadamente por hectárea?"
+reverso	"~154 €/ha. El arroz recibe ~154,17 €/ha de ayuda asociada. Además puede acogerse al ecorrégimen de bajo agua (~148,82 €/ha)."
+11	
+frente	"¿Qué porcentaje de las explotaciones arroceras reciben alguna ayuda de la PAC?"
+reverso	"99%. El 99% de las explotaciones arroceras reciben ayudas de la PAC. El arroz es uno de los sectores más dependientes de las ayudas."
+12	
+frente	"¿Qué es el 'desacoplamiento' en la PAC?"
+reverso	"Desvincular las ayudas de la producción: se paga por superficie/derechos, no por producir. El desacoplamiento significa que las ayudas no dependen de lo que se produzca ni de cuánto, sino de los derechos históricos y la superficie. El tabaco lo sufrió totalmente desde 2010."
+13	
+frente	"El algodón tiene un régimen de pago específico en la PAC. ¿Por qué?"
+reverso	"Tiene un pago específico por no estar en el Anexo I del Reg. 1308/2013. El algodón no está listado en el Anexo I de la OCM única (Reg. 1308/2013) y tiene un régimen específico de pago por hectárea, distinto de la ayuda asociada estándar."
+14	
+frente	"¿Qué es una OPFH?"
+reverso	"Organización de Productores de Frutas y Hortalizas. OPFH = Organización de Productores de Frutas y Hortalizas. Son la pieza clave para acceder a los fondos operativos de la ISFyH."
+15	
+frente	"¿Cuántas OPFH reconocidas tiene España aproximadamente?"
+reverso	"449 OP y 12 AOP. España tiene 449 Organizaciones de Productores (OP) y 12 Asociaciones de Organizaciones de Productores (AOP) reconocidas."
+16	
+frente	"¿Cuánto puede cofinanciar la UE del fondo operativo de una OPFH?"
+reverso	"Máximo el 50% del gasto real. La UE cofinancia hasta el 50% del gasto real del fondo operativo. La otra mitad viene de las aportaciones de los socios productores."
+17	
+frente	"Un programa operativo de OPFH dura entre 3 y 7 años. ¿Cuántas acciones medioambientales mínimas debe incluir?"
+reverso	"≥3 acciones, con ≥15% del gasto en medio ambiente. El programa operativo debe incluir al menos 3 acciones medioambientales y destinar al menos el 15% del gasto a medio ambiente."
+18	
+frente	"¿Qué sector recibe ayuda asociada para vacas nodrizas?"
+reverso	"Vacuno de carne (cría extensiva). La ayuda asociada al vacuno extensivo (vacas nodrizas) es de 186,6 M€. El cebo intensivo NO recibe ayuda asociada."
+19	
+frente	"¿Qué se prevé para la PAC post-2027 en cuanto al presupuesto?"
+reverso	"Un recorte de más del 20% del presupuesto. Se prevé un recorte de más del 20% en la PAC post-2027, lo cual es especialmente crítico para sectores donde la PAC ES el margen, como el cereal de secano."
+20	
+frente	"¿Tiene el aceite de oliva almacenamiento privado financiado por la PAC?"
+reverso	"Sí, con fondos FEAGA. El aceite de oliva tiene almacenamiento privado financiado por FEAGA como medida de regulación de mercado."
+21	
+frente	"¿Tiene el azúcar almacenamiento privado como herramienta de la PAC?"
+reverso	"Sí. El azúcar sí tiene almacenamiento privado como herramienta de regulación de mercado de la PAC."
+22	
+frente	"La ISFyH tiene 19 tipos de intervención para FyH. ¿A través de qué fondo se financia?"
+reverso	"FEAGA. La ISFyH se financia con FEAGA (primer pilar). Es una intervención sectorial obligatoria con 19 tipos de intervención."
+23	
+frente	"Desde 2027, ¿qué cambio afecta a las retiradas de producto en FyH?"
+reverso	"Las retiradas dejarán de ser gratuitas hasta un máx del 10% del volumen. Desde 2027, las retiradas dejarán de ser gratuitas para las OPFH, limitándose a un máximo del 10% del volumen comercializado."
+24	
+frente	"¿Cuánto tiempo mínimo debe un productor pertenecer a una OPFH?"
+reverso	"3 años. La adhesión mínima a una OPFH es de 3 años. Los programas operativos duran entre 3 y 7 años."
+25	
+frente	"¿Qué ecorrégimen específico puede acogerse el arroz?"
+reverso	"Ecorrégimen de manejo del agua (lámina de agua). El arroz puede acogerse al ecorrégimen de bajo agua (~148,82 €/ha), además de la ayuda asociada (~154,17 €/ha)."
+26	
+frente	"¿Qué ecorrégimen promueve el PEPAC para el sector COP?"
+reverso	"Rotación de cultivos. Para COP (cereales, oleaginosas, proteaginosas), el PEPAC promueve la rotación de cultivos como ecorrégimen."
+27	
+frente	"¿Qué es la OCM única?"
+reverso	"La Organización Común de Mercados (Reg. 1308/2013) que integra la regulación de casi todos los productos agrícolas. La OCM única (Reg. 1308/2013) integra la regulación de mercados de la mayoría de productos agrícolas en un solo marco legal europeo."
+28	
+frente	"¿Qué sector tiene un régimen de pago específico porque NO está en el Anexo I de la OCM única?"
+reverso	"Algodón (~1.241 €/ha). El algodón no está en el Anexo I del Reg. 1308/2013. Tiene un régimen de pago específico (~1.241 €/ha), distinto de la ayuda asociada estándar."
+29	
+frente	"¿Qué porcentaje de las explotaciones arroceras reciben ayuda de la PAC?"
+reverso	"99%. El 99% de las explotaciones arroceras reciben ayudas. El arroz es uno de los sectores más dependientes de la PAC."
+30	
+frente	"¿Qué significa 'desacoplamiento' en la PAC?"
+reverso	"Desvincular las ayudas de la producción: se paga por superficie/derechos, no por producir. El desacoplamiento desvincula las ayudas de lo que se produce y cuánto. El tabaco lo sufrió totalmente desde 2010."
+31	
+frente	"¿Qué es una OPFH y cuántas tiene España?"
+reverso	"Organización de Productores de FyH: 449 OP y 12 AOP. OPFH = Organización de Productores de Frutas y Hortalizas. España tiene 449 OP y 12 AOP (Asociaciones de OP)."
+32	
+frente	"¿Cuánto tiempo mínimo debe un productor pertenecer a una OPFH?"
+reverso	"3 años. La adhesión mínima a una OPFH es de 3 años. Los programas operativos duran entre 3 y 7 años."
+33	
+frente	"¿Se prevé algún cambio en el presupuesto de la PAC post-2027?"
+reverso	"Un recorte de más del 20%. Se prevé un recorte de más del 20% en la PAC post-2027, crítico para sectores donde la PAC ES el margen."
+34	
+frente	"Desde 2027, ¿qué cambio afecta a las retiradas de producto en FyH?"
+reverso	"Dejarán de ser gratuitas (máx 10% del volumen). Desde 2027, las retiradas dejarán de ser gratuitas para las OPFH, con límite del 10% del volumen comercializado."
+35	
+frente	"¿Qué ecorrégimen específico puede acogerse el arroz?"
+reverso	"Ecorrégimen de manejo del agua (lámina de agua). El arroz puede acogerse al ecorrégimen de bajo agua (~148,82 €/ha), además de la ayuda asociada (~154,17 €/ha)."
+desarrollo	[]
+3	
+categoria	"Politica Agraria"
+subcategoria	"Problemas por sector"
+test	
+0	
+pregunta	"¿Cuáles son los tres grandes problemas del sector arrocero?"
+opciones	
+0	"Fragmentación, sobreproducción y contaminación"
+1	"Exceso de producción, envejecimiento y sequía"
+2	"Plagas, competencia y mano de obra"
+3	"Agua, volatilidad de precios y metano"
+correcta	3
+1	
+pregunta	"¿Cuál es el principal problema estructural del vino español?"
+opciones	
+0	"Exceso de denominaciones de origen"
+1	"Dependencia de importaciones"
+2	"Atomización y venta a granel"
+3	"Falta de superficie plantada"
+correcta	2
+2	
+pregunta	"¿Qué contradicción enfrenta el tabaco?"
+opciones	
+0	"Extensivo vs intensivo"
+1	"Salud pública vs empleo rural (99% en Cáceres)"
+2	"Ecológico vs convencional"
+3	"Exportación vs consumo"
+correcta	1
+3	
+pregunta	"¿Qué problema sanitario afectó al porcino desde noviembre de 2025?"
+opciones	
+0	"Fiebre aftosa"
+1	"Peste Porcina Africana (PPA)"
+2	"Gripe aviar"
+3	"Enfermedad de Aujeszky"
+correcta	1
+4	
+pregunta	"¿Qué fenómeno causa oscilaciones en la producción de aceite de oliva?"
+opciones	
+0	"Competencia de Turquía"
+1	"Las plagas"
+2	"Los cambios en la PAC"
+3	"La vecería (alternancia de años on/off)"
+correcta	3
+5	
+pregunta	"¿Qué papel juega la PAC en la crisis de costes del COP?"
+opciones	
+0	"Solo ayuda al regadío"
+1	"Es irrelevante"
+2	"La PAC ES el margen para el cereal de secano"
+3	"Perjudica al sector"
+correcta	2
+6	
+pregunta	"¿Qué estrategias usa la industria del cacao ante el déficit?"
+opciones	
+0	"Sustituir por algarroba"
+1	"Reduflación y reformulación (CBE)"
+2	"Aumentar precio indefinidamente"
+3	"Cacao sintético"
+correcta	1
+7	
+pregunta	"¿Qué es un 'oligopsonio' y qué sector lo sufre?"
+opciones	
+0	"Un monopolio estatal"
+1	"Pocos compradores con gran poder: el tabaco lo sufre con las transformadoras"
+2	"Una subasta pública"
+3	"Muchos vendedores y muchos compradores"
+correcta	1
+8	
+pregunta	"¿Qué problemas sanitarios recientes ha tenido el vacuno en España?"
+opciones	
+0	"Ninguno relevante"
+1	"Gripe aviar"
+2	"Dermatosis nodular (2025), lengua azul y EHE"
+3	"Solo fiebre aftosa"
+correcta	2
+9	
+pregunta	"El sector COP depende de la proteína importada. ¿Qué plan intenta cambiar esto?"
+opciones	
+0	"Prohibir importaciones de soja"
+1	"El Plan de Proteína: pasar del 25% al 35% de autoabastecimiento para 2035"
+2	"Sustituir proteína vegetal por animal"
+3	"Triplicar la superficie de colza"
+correcta	1
+10	
+pregunta	"¿Qué son los Acuerdos de Blair House y cómo afectan al COP?"
+opciones	
+0	"Acuerdos sobre exportación de cereales"
+1	"Regulación de precios de intervención"
+2	"Normas de calidad para semillas"
+3	"Acuerdos UE-EE.UU. que limitan la superficie de oleaginosas en la UE"
+correcta	3
+11	
+pregunta	"¿Qué amenaza comercial supone Mercosur para el vacuno español?"
+opciones	
+0	"Entrada de carne con menores costes de producción y estándares diferentes"
+1	"Solo compite en lácteos"
+2	"Nada, Mercosur no exporta carne"
+3	"Solo afecta al porcino"
+correcta	0
+12	
+pregunta	"¿Qué es el 'relevo generacional' como problema del sector agrario?"
+opciones	
+0	"Cambio de política de un gobierno a otro"
+1	"Sustitución de cultivos tradicionales"
+2	"La falta de jóvenes que reemplacen a los agricultores envejecidos"
+3	"Rotación de personal en cooperativas"
+correcta	2
+13	
+pregunta	"¿Qué sistema de etiquetado nutricional preocupa al sector del aceite de oliva?"
+opciones	
+0	"Lista de ingredientes ampliada"
+1	"NutriScore (penaliza las grasas, incluidas las saludables)"
+2	"Código QR obligatorio"
+3	"Semáforo británico"
+correcta	1
+14	
+pregunta	"¿Por qué el descenso del consumo de carne es un problema para el vacuno?"
+opciones	
+0	"Solo afecta al pollo"
+1	"No es un problema, el consumo sube"
+2	"Es solo una moda pasajera"
+3	"La demanda interna cae por cambios de hábito, salud y conciencia ambiental"
+correcta	3
+15	
+pregunta	"¿Qué es un CBE y por qué preocupa a la industria del cacao?"
+opciones	
+0	"Crédito Bancario Empresarial"
+1	"Certificación de Buenas Prácticas"
+2	"Cocoa Butter Equivalent: grasas vegetales que sustituyen la manteca de cacao para abaratar costes"
+3	"Central de Bolsa Europea"
+correcta	2
+16	
+pregunta	"¿Dónde se concentra la producción mundial de cacao?"
+opciones	
+0	"América Central"
+1	"América del Sur"
+2	"Sudeste Asiático"
+3	"África Occidental (Costa de Marfil, Ghana)"
+correcta	3
+17	
+pregunta	"El precio de intervención de los cereales en la UE es de 101,31 €/t. ¿Por qué es problemático?"
+opciones	
+0	"Está completamente desfasado respecto a los costes reales de producción"
+1	"Es demasiado alto y frena las exportaciones"
+2	"Solo se aplica al trigo"
+3	"Cambia cada mes"
+correcta	0
+18	
+pregunta	"¿Por qué el algodón español sufre competencia internacional?"
+opciones	
+0	"Compite con países de menores costes laborales y con la fibra de poliéster"
+1	"El mercado está cerrado"
+2	"No tiene competencia"
+3	"Solo compite con el algodón griego"
+correcta	0
+19	
+pregunta	"¿Qué es la 'reduflación'?"
+opciones	
+0	"Reducir la cantidad de producto manteniendo el mismo envase y precio"
+1	"Ofrecer descuentos progresivos"
+2	"Inflar el envase con menos producto"
+3	"Bajar el precio un poco cada año"
+correcta	0
+20	
+pregunta	"¿Qué problema específico tienen los frutos de cáscara con la sequía?"
+opciones	
+0	"Solo afecta al pistacho"
+1	"Solo en invierno"
+2	"Son cultivos de secano en muchas zonas, muy vulnerables a la falta de agua"
+3	"No les afecta, son resistentes"
+correcta	2
+21	
+pregunta	"¿Qué problema estructural del porcino está vinculado al medio ambiente?"
+opciones	
+0	"La gestión de purines (residuos líquidos de las explotaciones intensivas)"
+1	"La deforestación por dehesas"
+2	"Las emisiones de CO₂ de los cerdos"
+3	"La contaminación acústica"
+correcta	0
+22	
+pregunta	"España es estructuralmente deficitaria en grano. ¿Qué significa?"
+opciones	
+0	"Exporta más de lo que importa"
+1	"Solo importa maíz"
+2	"Es autosuficiente en trigo"
+3	"Produce menos cereal del que consume, debe importar siempre"
+correcta	3
+23	
+pregunta	"¿Qué es un 'oligopsonio' y qué sector lo sufre?"
+opciones	
+0	"Un monopolio estatal de exportación"
+1	"Pocos compradores con gran poder: el tabaco (transformadoras)"
+2	"Una subasta pública"
+3	"Muchos compradores compitiendo"
+correcta	1
+24	
+pregunta	"¿Qué amenaza comercial supone Mercosur para el vacuno español?"
+opciones	
+0	"Entrada de carne con menores costes y estándares diferentes"
+1	"Solo compite en lácteos"
+2	"Nada, Mercosur no exporta carne"
+3	"Solo afecta al porcino"
+correcta	0
+25	
+pregunta	"¿Qué es el 'relevo generacional' como problema agrario?"
+opciones	
+0	"Rotación de personal en cooperativas"
+1	"Sustitución de cultivos tradicionales"
+2	"Cambio de política gubernamental"
+3	"La falta de jóvenes que reemplacen a agricultores envejecidos"
+correcta	3
+26	
+pregunta	"¿Por qué NutriScore preocupa al sector del aceite de oliva?"
+opciones	
+0	"Penaliza las grasas sin distinguir suficientemente las saludables"
+1	"Prohíbe usar 'virgen extra'"
+2	"Impone un impuesto al aceite"
+3	"Obliga a cambiar el envase"
+correcta	0
+27	
+pregunta	"¿Qué problema ambiental causa el porcino intensivo?"
+opciones	
+0	"La gestión de purines (contaminación de acuíferos por nitratos)"
+1	"Deforestación de dehesas"
+2	"Contaminación acústica"
+3	"Emisiones de metano del cerdo"
+correcta	0
+28	
+pregunta	"¿Qué son los Acuerdos de Blair House y cómo afectan al COP?"
+opciones	
+0	"Acuerdos sobre exportación de cereales"
+1	"Regulación de precios"
+2	"Normas de calidad para semillas"
+3	"Acuerdos UE-EE.UU. que limitan la superficie de oleaginosas en la UE"
+correcta	3
+29	
+pregunta	"España es estructuralmente deficitaria en grano. ¿Qué significa?"
+opciones	
+0	"Exporta más de lo que importa"
+1	"Solo importa maíz"
+2	"Es autosuficiente"
+3	"Produce menos cereal del que consume, debe importar siempre"
+correcta	3
+30	
+pregunta	"¿Qué problemas sanitarios recientes ha tenido el vacuno en España?"
+opciones	
+0	"Ninguno relevante"
+1	"Gripe aviar"
+2	"Dermatosis nodular (2025), lengua azul y EHE"
+3	"Solo fiebre aftosa"
+correcta	2
+31	
+pregunta	"¿Qué producen los frutos de cáscara de CLM que destaca internacionalmente?"
+opciones	
+0	"Solo almendra para exportar"
+1	"IGP Mazapán de Toledo y futura IGP Pistacho de CLM"
+2	"Ningún producto diferenciado"
+3	"Solo nueces a granel"
+correcta	1
+flashcards	
+0	
+frente	"¿Cuáles son los tres grandes problemas del sector arrocero?"
+reverso	"Agua, volatilidad de precios y metano. Agua (riego por inundación), volatilidad (mercado fino) y metano (emisión por cultivo inundado)."
+1	
+frente	"¿Cuál es el principal problema estructural del vino español?"
+reverso	"Atomización y venta a granel. 77% de existencias y ~60% de exportaciones a granel. DOP: 8,3 €/l vs 1,8 €/l sin ella. 70% explotaciones <0,5 ha."
+2	
+frente	"¿Qué contradicción enfrenta el tabaco?"
+reverso	"Salud pública vs empleo rural (99% en Cáceres). Salud vs empleo rural: 99% en Cáceres. Además sufre oligopsonio, altos costes y demanda declinante."
+3	
+frente	"¿Qué problema sanitario afectó al porcino desde noviembre de 2025?"
+reverso	"Peste Porcina Africana (PPA). PPA desde nov 2025. España = 65% de exportaciones porcinas UE, impacto enorme."
+4	
+frente	"¿Qué fenómeno causa oscilaciones en la producción de aceite de oliva?"
+reverso	"La vecería (alternancia de años on/off). La vecería es la alternancia natural del olivo. Genera fuerte volatilidad de precios."
+5	
+frente	"¿Qué papel juega la PAC en la crisis de costes del COP?"
+reverso	"La PAC ES el margen para el cereal de secano. Para cereal de secano, la PAC es literalmente el margen de beneficio. Costes +21,6%, precio intervención desfasado (101,31 €/t)."
+6	
+frente	"¿Qué estrategias usa la industria del cacao ante el déficit?"
+reverso	"Reduflación y reformulación (CBE). Reduflación (misma caja, menos producto) y reformulación con CBE (grasas vegetales más baratas que la manteca de cacao)."
+7	
+frente	"¿Qué es un 'oligopsonio' y qué sector lo sufre?"
+reverso	"Pocos compradores con gran poder: el tabaco lo sufre con las transformadoras. Oligopsonio = pocos compradores. En el tabaco, los productores dependen de pocas empresas transformadoras, que tienen poder de negociación."
+8	
+frente	"¿Qué problemas sanitarios recientes ha tenido el vacuno en España?"
+reverso	"Dermatosis nodular (2025), lengua azul y EHE. El vacuno ha sufrido dermatosis nodular (2025), lengua azul y EHE (Enfermedad Hemorrágica Epizoótica)."
+9	
+frente	"El sector COP depende de la proteína importada. ¿Qué plan intenta cambiar esto?"
+reverso	"El Plan de Proteína: pasar del 25% al 35% de autoabastecimiento para 2035. El Plan de Proteína busca aumentar el autoabastecimiento del 25% al 35% para 2035. La UE es muy dependiente de soja importada (Acuerdos de Blair House)."
+10	
+frente	"¿Qué son los Acuerdos de Blair House y cómo afectan al COP?"
+reverso	"Acuerdos UE-EE.UU. que limitan la superficie de oleaginosas en la UE. Los Acuerdos de Blair House (1992) limitaron la superficie de oleaginosas en la UE, creando dependencia de proteína importada (soja)."
+11	
+frente	"¿Qué amenaza comercial supone Mercosur para el vacuno español?"
+reverso	"Entrada de carne con menores costes de producción y estándares diferentes. Mercosur (Brasil, Argentina) produce vacuno con costes muy inferiores y estándares sanitarios y ambientales diferentes, lo que genera competencia desleal percibida."
+12	
+frente	"¿Qué es el 'relevo generacional' como problema del sector agrario?"
+reverso	"La falta de jóvenes que reemplacen a los agricultores envejecidos. El relevo generacional es la falta de incorporación de jóvenes a la agricultura. En viñedo, 35% de titulares >65 años. Es problema transversal a muchos sectores."
+13	
+frente	"¿Qué sistema de etiquetado nutricional preocupa al sector del aceite de oliva?"
+reverso	"NutriScore (penaliza las grasas, incluidas las saludables). NutriScore preocupa porque su algoritmo penaliza las grasas sin distinguir suficientemente entre tipos, perjudicando al aceite de oliva (grasa saludable)."
+14	
+frente	"¿Por qué el descenso del consumo de carne es un problema para el vacuno?"
+reverso	"La demanda interna cae por cambios de hábito, salud y conciencia ambiental. El consumo de carne de vacuno desciende por preocupaciones de salud, bienestar animal y huella ambiental. España tiene autoabastecimiento del 113%, así que necesita exportar."
+15	
+frente	"¿Qué es un CBE y por qué preocupa a la industria del cacao?"
+reverso	"Cocoa Butter Equivalent: grasas vegetales que sustituyen la manteca de cacao para abaratar costes. CBE = Cocoa Butter Equivalent. Son grasas vegetales más baratas que la manteca de cacao, usadas para reformular productos ante el déficit de cacao."
+16	
+frente	"¿Dónde se concentra la producción mundial de cacao?"
+reverso	"África Occidental (Costa de Marfil, Ghana). La producción está hiperconcentrada en África Occidental, lo que crea vulnerabilidad ante cualquier perturbación climática o política."
+17	
+frente	"El precio de intervención de los cereales en la UE es de 101,31 €/t. ¿Por qué es problemático?"
+reverso	"Está completamente desfasado respecto a los costes reales de producción. 101,31 €/t está muy por debajo de los costes de producción actuales (que subieron un 21,6%). No sirve como red de seguridad real."
+18	
+frente	"¿Por qué el algodón español sufre competencia internacional?"
+reverso	"Compite con países de menores costes laborales y con la fibra de poliéster. El algodón español compite con algodón de países con costes laborales menores Y con el poliéster (fibra sintética más barata)."
+19	
+frente	"¿Qué es la 'reduflación'?"
+reverso	"Reducir la cantidad de producto manteniendo el mismo envase y precio. Reduflación = shrinkflation: misma caja, mismo precio, menos producto. Es una estrategia de la industria del cacao/chocolate ante el déficit de materia prima."
+20	
+frente	"¿Qué problema específico tienen los frutos de cáscara con la sequía?"
+reverso	"Son cultivos de secano en muchas zonas, muy vulnerables a la falta de agua. Muchos frutos de cáscara (almendro) se cultivan en secano y son muy vulnerables a la sequía. Además sufren heladas tardías, altos costes y competencia internacional."
+21	
+frente	"¿Qué problema estructural del porcino está vinculado al medio ambiente?"
+reverso	"La gestión de purines (residuos líquidos de las explotaciones intensivas). La gestión de purines del porcino intensivo es un problema ambiental serio (contaminación de acuíferos, nitratos). El FEADER cubre ayudas para gestión de purines."
+22	
+frente	"España es estructuralmente deficitaria en grano. ¿Qué significa?"
+reverso	"Produce menos cereal del que consume, debe importar siempre. España produce menos cereal del que necesita (alimentación humana + piensos animales), por lo que depende estructuralmente de las importaciones."
+23	
+frente	"¿Qué es un 'oligopsonio' y qué sector lo sufre?"
+reverso	"Pocos compradores con gran poder: el tabaco (transformadoras). Oligopsonio = pocos compradores. En el tabaco, los productores dependen de pocas transformadoras, que tienen el poder de negociación."
+24	
+frente	"¿Qué amenaza comercial supone Mercosur para el vacuno español?"
+reverso	"Entrada de carne con menores costes y estándares diferentes. Brasil y Argentina producen vacuno a costes muy inferiores y con estándares sanitarios/ambientales distintos, generando competencia desleal percibida."
+25	
+frente	"¿Qué es el 'relevo generacional' como problema agrario?"
+reverso	"La falta de jóvenes que reemplacen a agricultores envejecidos. El relevo generacional: falta de jóvenes en la agricultura. En viñedo, 35% de titulares >65 años. Es transversal a muchos sectores."
+26	
+frente	"¿Por qué NutriScore preocupa al sector del aceite de oliva?"
+reverso	"Penaliza las grasas sin distinguir suficientemente las saludables. NutriScore penaliza las grasas sin distinguir suficientemente entre grasas saludables (como el aceite de oliva) e insalubres."
+27	
+frente	"¿Qué problema ambiental causa el porcino intensivo?"
+reverso	"La gestión de purines (contaminación de acuíferos por nitratos). Los purines del porcino intensivo contaminan acuíferos (nitratos). El FEADER cubre ayudas para gestión de purines."
+28	
+frente	"¿Qué son los Acuerdos de Blair House y cómo afectan al COP?"
+reverso	"Acuerdos UE-EE.UU. que limitan la superficie de oleaginosas en la UE. Los Acuerdos de Blair House (1992) limitaron la superficie de oleaginosas en la UE, creando dependencia de proteína importada (soja)."
+29	
+frente	"España es estructuralmente deficitaria en grano. ¿Qué significa?"
+reverso	"Produce menos cereal del que consume, debe importar siempre. España necesita importar cereal porque la producción no cubre el consumo (humano + piensos animales)."
+30	
+frente	"¿Qué problemas sanitarios recientes ha tenido el vacuno en España?"
+reverso	"Dermatosis nodular (2025), lengua azul y EHE. El vacuno ha sufrido dermatosis nodular (2025), lengua azul y EHE (Enfermedad Hemorrágica Epizoótica)."
+31	
+frente	"¿Qué producen los frutos de cáscara de CLM que destaca internacionalmente?"
+reverso	"IGP Mazapán de Toledo y futura IGP Pistacho de CLM. CLM tiene la IGP Mazapán de Toledo y en tramitación la futura IGP Pistacho de CLM. DOP Nueces de Nerpio en Albacete."
+desarrollo	[]
+4	
+categoria	"Politica Agraria"
+subcategoria	"CBAM"
+test	
+0	
+pregunta	"¿Cuáles son los 6 sectores cubiertos por el CBAM?"
+opciones	
+0	"Cereales, algodón, azúcar, tabaco, arroz y vino"
+1	"Hierro/acero, aluminio, cemento, electricidad, hidrógeno y fertilizantes"
+2	"Hierro/acero, aluminio, cemento, electricidad, plásticos y textiles"
+3	"Ganado bovino, cacao, café, palma, caucho y soja"
+correcta	1
+1	
+pregunta	"¿Qué significa CBAM?"
+opciones	
+0	"Central Bank Adjustment Model"
+1	"Carbon Based Agriculture Metric"
+2	"Carbon Border Adjustment Mechanism (Mecanismo de Ajuste en Frontera por Carbono)"
+3	"Common Border Agriculture Market"
+correcta	2
+2	
+pregunta	"¿Qué es la 'fuga de carbono' que el CBAM intenta evitar?"
+opciones	
+0	"La pérdida de bosques que absorben CO₂"
+1	"Que industrias se trasladen a países sin coste de CO₂ para evitar pagar por emisiones"
+2	"La fuga de CO₂ de los depósitos de captura"
+3	"Las emisiones del transporte de mercancías"
+correcta	1
+3	
+pregunta	"¿Qué emisiones mide el CBAM?"
+opciones	
+0	"Solo emisiones del transporte"
+1	"Todas las emisiones del ciclo de vida"
+2	"Emisiones del campo y la distribución"
+3	"Solo emisiones de fabricación/manufactura, NO de campo"
+correcta	3
+4	
+pregunta	"¿Cómo se fija el precio del certificado CBAM?"
+opciones	
+0	"La Comisión lo calcula a partir de los precios de subasta del ETS"
+1	"Los Estados miembros lo deciden individualmente"
+2	"Los importadores lo negocian libremente"
+3	"Se fija una vez al año por el Parlamento"
+correcta	0
+5	
+pregunta	"¿Qué es el ETS europeo?"
+opciones	
+0	"European Trade Standard"
+1	"European Transport Security"
+2	"European Emissions Trading System: mercado de derechos de emisión de CO₂"
+3	"Environmental Tax System"
+correcta	2
+6	
+pregunta	"¿Qué es la 'fuga de carbono' que el CBAM intenta evitar?"
+opciones	
+0	"La pérdida de bosques"
+1	"Que industrias se trasladen a países sin coste de CO₂"
+2	"La fuga de CO₂ de depósitos de captura"
+3	"Las emisiones del transporte"
+correcta	1
+7	
+pregunta	"¿Qué emisiones mide el CBAM en fertilizantes?"
+opciones	
+0	"Emisiones del campo y la distribución"
+1	"Solo emisiones del transporte"
+2	"Solo emisiones de fabricación (la fábrica), NO las del uso en campo"
+3	"Todas las emisiones del ciclo de vida"
+correcta	2
+8	
+pregunta	"¿Cómo se fija el precio del certificado CBAM?"
+opciones	
+0	"La Comisión lo calcula semanalmente a partir de las subastas del ETS"
+1	"Cada Estado miembro lo decide"
+2	"Los importadores lo negocian"
+3	"Se fija una vez al año por el Parlamento"
+correcta	0
+flashcards	
+0	
+frente	"¿Cuáles son los 6 sectores cubiertos por el CBAM?"
+reverso	"Hierro/acero, aluminio, cemento, electricidad, hidrógeno y fertilizantes. CBAM: hierro/acero, aluminio, cemento, electricidad, hidrógeno y fertilizantes. Solo mide emisiones de fabricación, NO de campo."
+1	
+frente	"¿Qué significa CBAM?"
+reverso	"Carbon Border Adjustment Mechanism (Mecanismo de Ajuste en Frontera por Carbono). CBAM = Carbon Border Adjustment Mechanism. Aplica un precio al carbono de las importaciones para evitar la fuga de carbono."
+2	
+frente	"¿Qué es la 'fuga de carbono' que el CBAM intenta evitar?"
+reverso	"Que industrias se trasladen a países sin coste de CO₂ para evitar pagar por emisiones. Fuga de carbono = empresas que trasladan producción a países sin coste de CO₂, evitando el ETS. El CBAM lo evita poniendo precio al carbono importado."
+3	
+frente	"¿Qué emisiones mide el CBAM?"
+reverso	"Solo emisiones de fabricación/manufactura, NO de campo. El CBAM solo mide emisiones de fabricación (producción industrial). En fertilizantes, mide las emisiones de la fábrica, NO las del uso en campo."
+4	
+frente	"¿Cómo se fija el precio del certificado CBAM?"
+reverso	"La Comisión lo calcula a partir de los precios de subasta del ETS. El precio del certificado CBAM lo fija la Comisión semanalmente a partir de las subastas del ETS en la EEX."
+5	
+frente	"¿Qué es el ETS europeo?"
+reverso	"European Emissions Trading System: mercado de derechos de emisión de CO₂. ETS = régimen de comercio de derechos de emisión de la UE. Las empresas compran derechos para emitir CO₂. Cotizan en la EEX."
+6	
+frente	"¿Qué es la 'fuga de carbono' que el CBAM intenta evitar?"
+reverso	"Que industrias se trasladen a países sin coste de CO₂. Fuga de carbono = empresas que trasladan producción a países sin coste de CO₂ para evitar el ETS. El CBAM lo evita poniendo precio al carbono importado."
+7	
+frente	"¿Qué emisiones mide el CBAM en fertilizantes?"
+reverso	"Solo emisiones de fabricación (la fábrica), NO las del uso en campo. El CBAM solo mide emisiones de fabricación industrial. En fertilizantes, las emisiones de la fábrica, no las del uso agrícola."
+8	
+frente	"¿Cómo se fija el precio del certificado CBAM?"
+reverso	"La Comisión lo calcula semanalmente a partir de las subastas del ETS. La Comisión fija el precio semanalmente basándose en las subastas del ETS en la EEX."
+desarrollo	[]
+5	
+categoria	"Politica Agraria"
+subcategoria	"EUDR"
+test	
+0	
+pregunta	"¿Cuáles son los 7 productos cubiertos por el EUDR?"
+opciones	
+0	"Cereales, arroz, algodón, azúcar, tabaco, vino y aceite"
+1	"Cacao, café, palma, caucho, soja, madera y algodón"
+2	"Ganado bovino, cacao, café, palma, caucho, soja y madera"
+3	"Los mismos 6 que el CBAM"
+correcta	2
+1	
+pregunta	"¿Qué significa EUDR?"
+opciones	
+0	"European Union Direct Regulation"
+1	"EU Development Report"
+2	"EU Deforestation Regulation (Reglamento de Deforestación de la UE)"
+3	"European Union Drought Response"
+correcta	2
+2	
+pregunta	"¿Cuál es la fecha de corte del EUDR?"
+opciones	
+0	"1 de enero de 2020"
+1	"1 de enero de 2023"
+2	"31 de diciembre de 2025"
+3	"31 de diciembre de 2020"
+correcta	3
+3	
+pregunta	"¿Cómo clasifica el EUDR el riesgo de deforestación de los países?"
+opciones	
+0	"Rojo, amarillo y verde"
+1	"No hay clasificación por países"
+2	"Solo hay riesgo alto o bajo"
+3	"Bajo (1% verificación), Estándar (3%) y Alto (9%)"
+correcta	3
+4	
+pregunta	"¿Hasta cuánto pueden llegar las sanciones por incumplir el EUDR?"
+opciones	
+0	"Prohibición de 1 año de importación"
+1	"4% de la facturación anual"
+2	"Solo una advertencia"
+3	"1.000 € de multa fija"
+correcta	1
+5	
+pregunta	"¿Produce España café o cacao?"
+opciones	
+0	"Sí, en Canarias produce café"
+1	"Sí, el cacao se cultiva en Galicia"
+2	"No, 0% de producción primaria, pero es gigante industrial en transformación de ambos"
+3	"Sí, importa grano verde pero lo cultiva"
+correcta	2
+6	
+pregunta	"¿Cómo clasifica el EUDR el riesgo de deforestación de los países?"
+opciones	
+0	"Rojo, amarillo y verde"
+1	"No hay clasificación"
+2	"Solo hay riesgo alto o bajo"
+3	"Bajo (1% verificación), Estándar (3%) y Alto (9%)"
+correcta	3
+7	
+pregunta	"¿Hasta cuánto pueden llegar las sanciones del EUDR?"
+opciones	
+0	"Prohibición temporal de 1 año"
+1	"4% de la facturación anual"
+2	"Solo una advertencia"
+3	"1.000 € de multa fija"
+correcta	1
+8	
+pregunta	"¿Produce España café o cacao?"
+opciones	
+0	"Sí, en Canarias"
+1	"Sí, cacao en Galicia"
+2	"No, 0% producción primaria, pero es gigante en transformación industrial"
+3	"Sí, importa grano verde pero lo cultiva"
+correcta	2
+flashcards	
+0	
+frente	"¿Cuáles son los 7 productos cubiertos por el EUDR?"
+reverso	"Ganado bovino, cacao, café, palma, caucho, soja y madera. EUDR: ganado bovino, cacao, café, palma, caucho, soja y madera. Fecha de corte: 31 dic 2020."
+1	
+frente	"¿Qué significa EUDR?"
+reverso	"EU Deforestation Regulation (Reglamento de Deforestación de la UE). EUDR = Reglamento de Deforestación de la UE. Prohíbe importar productos vinculados a deforestación posterior al 31/12/2020."
+2	
+frente	"¿Cuál es la fecha de corte del EUDR?"
+reverso	"31 de diciembre de 2020. Los productos no pueden proceder de tierras deforestadas después del 31 de diciembre de 2020."
+3	
+frente	"¿Cómo clasifica el EUDR el riesgo de deforestación de los países?"
+reverso	"Bajo (1% verificación), Estándar (3%) y Alto (9%). Tres niveles: Bajo (1% verificación), Estándar (3%), Alto (9%). La verificación es proporcional al riesgo del país de origen."
+4	
+frente	"¿Hasta cuánto pueden llegar las sanciones por incumplir el EUDR?"
+reverso	"4% de la facturación anual. Las sanciones pueden alcanzar el 4% de la facturación anual del operador. Es una medida disuasoria muy fuerte."
+5	
+frente	"¿Produce España café o cacao?"
+reverso	"No, 0% de producción primaria, pero es gigante industrial en transformación de ambos. España: 0% producción primaria de café/cacao. Pero es uno de los mayores transformadores industriales (tostado, molienda, chocolate) de Europa."
+6	
+frente	"¿Cómo clasifica el EUDR el riesgo de deforestación de los países?"
+reverso	"Bajo (1% verificación), Estándar (3%) y Alto (9%). Tres niveles: Bajo (1% verificación), Estándar (3%), Alto (9%). La verificación es proporcional al riesgo."
+7	
+frente	"¿Hasta cuánto pueden llegar las sanciones del EUDR?"
+reverso	"4% de la facturación anual. Sanciones de hasta el 4% de la facturación anual del operador. Es una medida disuasoria muy fuerte."
+8	
+frente	"¿Produce España café o cacao?"
+reverso	"No, 0% producción primaria, pero es gigante en transformación industrial. España: 0% producción primaria de café/cacao. Pero es uno de los mayores transformadores industriales de Europa."
+desarrollo	[]
+6	
+categoria	"Politica Agraria"
+subcategoria	"Seguros agrarios"
+test	
+0	
+pregunta	"En seguros agrarios, ¿qué tipo de riesgo NO está cubierto?"
+opciones	
+0	"Riesgo de mercado (caídas de precio)"
+1	"Pedrisco"
+2	"Producción (heladas, sequía)"
+3	"Muerte de animales"
+correcta	0
+1	
+pregunta	"¿Qué agente gestiona el pool de coaseguro?"
+opciones	
+0	"Agroseguro"
+1	"CCS"
+2	"DGS"
+3	"ENESA"
+correcta	0
+2	
+pregunta	"¿Qué ley regula el sistema de seguros agrarios en España?"
+opciones	
+0	"Ley 25/2015"
+1	"Ley Orgánica 1/2010"
+2	"Ley 5/2000"
+3	"Ley 87/1978"
+correcta	3
+3	
+pregunta	"¿Cuáles son las 4 características del sistema de seguros agrarios español?"
+opciones	
+0	"Privado, Voluntario, Individual y Libre"
+1	"Básico, Intermedio, Avanzado y Premium"
+2	"Obligatorio, Público, Gratuito y Universal"
+3	"Combinado, Subvencionado, Público-privado y Concertado"
+correcta	3
+4	
+pregunta	"¿Qué papel tiene ENESA en el sistema de seguros agrarios?"
+opciones	
+0	"Es la aseguradora principal"
+1	"Gestiona el pool de coaseguro"
+2	"Paga directamente las indemnizaciones"
+3	"Diseña la política de seguros y gestiona las subvenciones"
+correcta	3
+5	
+pregunta	"¿Qué papel tiene el Consorcio de Compensación de Seguros (CCS)?"
+opciones	
+0	"Gestiona las subvenciones"
+1	"Reasegurador: cubre riesgos extraordinarios y catastróficos"
+2	"Fija las primas"
+3	"Aseguradora principal"
+correcta	1
+6	
+pregunta	"¿Cuál es el flujo del sistema de seguros agrarios?"
+opciones	
+0	"Explotación → ENESA → Pago directo"
+1	"Explotación → Intermediarios → Agroseguro (pool) → Reaseguro (CCS)"
+2	"Productor → Ministerio → Indemnización"
+3	"Cooperativa → Banco → Seguro"
+correcta	1
+7	
+pregunta	"¿Qué tres tipos de riesgo existen en la agricultura?"
+opciones	
+0	"Interno, Externo y Mixto"
+1	"Solo el climático"
+2	"Financiero, Legal y Técnico"
+3	"Producción, Mercado y Personal"
+correcta	3
+8	
+pregunta	"¿Cuáles son las 4 características del sistema de seguros agrarios español?"
+opciones	
+0	"Privado, Voluntario, Individual y Libre"
+1	"Básico, Intermedio, Avanzado y Premium"
+2	"Obligatorio, Público, Gratuito y Universal"
+3	"Combinado, Subvencionado, Público-privado y Concertado"
+correcta	3
+9	
+pregunta	"¿Qué ley regula el sistema de seguros agrarios en España?"
+opciones	
+0	"Ley 25/2015"
+1	"Ley Orgánica 1/2010"
+2	"Ley 5/2000"
+3	"Ley 87/1978"
+correcta	3
+10	
+pregunta	"¿Qué papel tiene ENESA en el sistema de seguros agrarios?"
+opciones	
+0	"Es la aseguradora principal"
+1	"Gestiona el pool de coaseguro"
+2	"Paga indemnizaciones directamente"
+3	"Diseña la política de seguros y gestiona las subvenciones"
+correcta	3
+11	
+pregunta	"¿Cuál es el flujo del sistema de seguros agrarios?"
+opciones	
+0	"Explotación → ENESA → Pago directo"
+1	"Explotación → Intermediarios → Agroseguro (pool) → Reaseguro (CCS)"
+2	"Productor → Ministerio → Indemnización"
+3	"Cooperativa → Banco → Seguro"
+correcta	1
+flashcards	
+0	
+frente	"En seguros agrarios, ¿qué tipo de riesgo NO está cubierto?"
+reverso	"Riesgo de mercado (caídas de precio). El sistema cubre producción, NO mercado. Para volatilidad de precios se usan futuros y opciones."
+1	
+frente	"¿Qué agente gestiona el pool de coaseguro?"
+reverso	"Agroseguro. Agroseguro gestiona el pool de coaseguro. ENESA hace política y subvenciones. CCS interviene como reasegurador."
+2	
+frente	"¿Qué ley regula el sistema de seguros agrarios en España?"
+reverso	"Ley 87/1978. La Ley 87/1978 establece el sistema de seguros agrarios combinados en España. Es un sistema subvencionado y público-privado."
+3	
+frente	"¿Cuáles son las 4 características del sistema de seguros agrarios español?"
+reverso	"Combinado, Subvencionado, Público-privado y Concertado. El sistema es: Combinado (cubre varios riesgos), Subvencionado (Estado + CCAA + UE), Público-privado (colaboración), Concertado (plan anual negociado)."
+4	
+frente	"¿Qué papel tiene ENESA en el sistema de seguros agrarios?"
+reverso	"Diseña la política de seguros y gestiona las subvenciones. ENESA (Entidad Estatal de Seguros Agrarios) diseña la política de seguros agrarios y gestiona las subvenciones. No es aseguradora."
+5	
+frente	"¿Qué papel tiene el Consorcio de Compensación de Seguros (CCS)?"
+reverso	"Reasegurador: cubre riesgos extraordinarios y catastróficos. El CCS actúa como reasegurador en el sistema de seguros agrarios, cubriendo riesgos extraordinarios y catastróficos."
+6	
+frente	"¿Cuál es el flujo del sistema de seguros agrarios?"
+reverso	"Explotación → Intermediarios → Agroseguro (pool) → Reaseguro (CCS). El flujo es: la explotación contrata a través de intermediarios, que canalizan al pool de Agroseguro, con reaseguro del CCS."
+7	
+frente	"¿Qué tres tipos de riesgo existen en la agricultura?"
+reverso	"Producción, Mercado y Personal. Los tres tipos son: Producción (clima, plagas, enfermedades: sí cubierto), Mercado (precios: NO cubierto en España) y Personal (accidentes, enfermedad del agricultor)."
+8	
+frente	"¿Cuáles son las 4 características del sistema de seguros agrarios español?"
+reverso	"Combinado, Subvencionado, Público-privado y Concertado. El sistema es: Combinado (varios riesgos), Subvencionado (Estado + CCAA + UE), Público-privado (colaboración), Concertado (plan anual negociado)."
+9	
+frente	"¿Qué ley regula el sistema de seguros agrarios en España?"
+reverso	"Ley 87/1978. La Ley 87/1978 establece el sistema de seguros agrarios combinados en España."
+10	
+frente	"¿Qué papel tiene ENESA en el sistema de seguros agrarios?"
+reverso	"Diseña la política de seguros y gestiona las subvenciones. ENESA = Entidad Estatal de Seguros Agrarios. Diseña la política y gestiona subvenciones. No es aseguradora."
+11	
+frente	"¿Cuál es el flujo del sistema de seguros agrarios?"
+reverso	"Explotación → Intermediarios → Agroseguro (pool) → Reaseguro (CCS). Explotación contrata a través de intermediarios, que canalizan al pool de Agroseguro, con reaseguro del CCS."
+desarrollo	[]
+7	
+categoria	"Politica Agraria"
+subcategoria	"Agricultura ecológica"
+test	
+0	
+pregunta	"¿Cuánto dura el periodo de conversión para viñedo y olivar?"
+opciones	
+0	"2 años"
+1	"1 año"
+2	"5 años"
+3	"3 años"
+correcta	3
+1	
+pregunta	"¿Qué reglamento europeo regula la agricultura ecológica actualmente?"
+opciones	
+0	"Reglamento UE 2018/848"
+1	"Directiva 91/676"
+2	"Reglamento UE 1308/2013"
+3	"Reglamento CE 834/2007"
+correcta	0
+2	
+pregunta	"La Estrategia 'De la Granja a la Mesa' tiene un objetivo para ecológico. ¿Cuál?"
+opciones	
+0	"100% para 2050"
+1	"25% de la superficie de la UE en ecológico"
+2	"10%"
+3	"50%"
+correcta	1
+3	
+pregunta	"¿Cuánta superficie tenía España en ecológico en 2025?"
+opciones	
+0	"10 millones de ha"
+1	"500.000 ha"
+2	"Casi 3 millones de hectáreas"
+3	"100.000 ha"
+correcta	2
+4	
+pregunta	"¿Qué porcentaje del viñedo español era ecológico en 2025?"
+opciones	
+0	"2,1%"
+1	"35,8%"
+2	"19,4%"
+3	"7,2%"
+correcta	2
+5	
+pregunta	"¿Cuánto dura el periodo de conversión a ecológico para cultivos anuales?"
+opciones	
+0	"1 año"
+1	"3 años"
+2	"5 años"
+3	"2 años"
+correcta	3
+6	
+pregunta	"¿Cuánto dura el periodo de conversión para cultivos anuales?"
+opciones	
+0	"2 años"
+1	"1 año"
+2	"5 años"
+3	"3 años"
+correcta	0
+7	
+pregunta	"¿Cuánta superficie tenía España en ecológico en 2025?"
+opciones	
+0	"10 millones de ha"
+1	"500.000 ha"
+2	"Casi 3 millones de hectáreas"
+3	"100.000 ha"
+correcta	2
+8	
+pregunta	"¿Qué porcentaje del viñedo español era ecológico en 2025?"
+opciones	
+0	"2,1%"
+1	"35,8%"
+2	"19,4%"
+3	"7,2%"
+correcta	2
+flashcards	
+0	
+frente	"¿Cuánto dura el periodo de conversión para viñedo y olivar?"
+reverso	"3 años. Leñosos (viña, olivo) = 3 años. Cultivos anuales = 2 años. Reg. UE 2018/848."
+1	
+frente	"¿Qué reglamento europeo regula la agricultura ecológica actualmente?"
+reverso	"Reglamento UE 2018/848. El Reglamento UE 2018/848 es el actual marco de agricultura ecológica, sustituyendo al anterior 834/2007."
+2	
+frente	"La Estrategia 'De la Granja a la Mesa' tiene un objetivo para ecológico. ¿Cuál?"
+reverso	"25% de la superficie de la UE en ecológico. El objetivo es el 25% de la superficie agrícola de la UE en ecológico."
+3	
+frente	"¿Cuánta superficie tenía España en ecológico en 2025?"
+reverso	"Casi 3 millones de hectáreas. España tenía 2.986.824 ha en ecológico en 2025. Es uno de los países líderes de la UE en superficie ecológica."
+4	
+frente	"¿Qué porcentaje del viñedo español era ecológico en 2025?"
+reverso	"19,4%. El 19,4% del viñedo español era ecológico, una de las proporciones más altas entre los cultivos."
+5	
+frente	"¿Cuánto dura el periodo de conversión a ecológico para cultivos anuales?"
+reverso	"2 años. Cultivos anuales = 2 años de conversión. Leñosos (viña, olivo) = 3 años. Reg. UE 2018/848."
+6	
+frente	"¿Cuánto dura el periodo de conversión para cultivos anuales?"
+reverso	"2 años. Cultivos anuales = 2 años de conversión. Leñosos (viña, olivo) = 3 años."
+7	
+frente	"¿Cuánta superficie tenía España en ecológico en 2025?"
+reverso	"Casi 3 millones de hectáreas. España: 2.986.824 ha en ecológico en 2025, uno de los líderes de la UE."
+8	
+frente	"¿Qué porcentaje del viñedo español era ecológico en 2025?"
+reverso	"19,4%. El 19,4% del viñedo era ecológico, una de las proporciones más altas entre los cultivos."
+desarrollo	[]
+8	
+categoria	"Politica Agraria"
+subcategoria	"Volatilidad de precios"
+test	
+0	
+pregunta	"¿Qué diferencia hay entre un contrato de futuros y una opción call?"
+opciones	
+0	"Son sinónimos"
+1	"El futuro es más barato siempre"
+2	"El futuro obliga a ejecutar; la call da derecho a comprar sin obligación"
+3	"La call obliga y el futuro no"
+correcta	2
+1	
+pregunta	"¿Por qué la volatilidad de precios es especialmente grave en agricultura?"
+opciones	
+0	"No es un problema real"
+1	"Solo afecta a las exportaciones"
+2	"Porque los productores no pueden ajustar la producción rápidamente (ciclos biológicos largos)"
+3	"Porque las subvenciones la eliminan"
+correcta	2
+2	
+pregunta	"¿Qué herramientas de mercado existen para gestionar la volatilidad de precios?"
+opciones	
+0	"Solo los seguros agrarios"
+1	"Contratos de futuros y opciones"
+2	"No existe ninguna herramienta"
+3	"Solo la intervención pública"
+correcta	1
+3	
+pregunta	"¿Por qué la volatilidad de precios es especialmente grave en agricultura?"
+opciones	
+0	"No es un problema real"
+1	"Solo afecta a las exportaciones"
+2	"Los ciclos biológicos largos impiden ajustar la producción rápidamente"
+3	"Las subvenciones la eliminan"
+correcta	2
+4	
+pregunta	"¿Qué herramientas de mercado existen contra la volatilidad de precios?"
+opciones	
+0	"Contratos de futuros y opciones"
+1	"Solo la intervención pública"
+2	"No existe ninguna herramienta"
+3	"Solo los seguros agrarios"
+correcta	0
+flashcards	
+0	
+frente	"¿Qué diferencia hay entre un contrato de futuros y una opción call?"
+reverso	"El futuro obliga a ejecutar; la call da derecho a comprar sin obligación. Un futuro obliga a ambas partes. Una opción call da el derecho (no la obligación) a comprar a un precio pactado. El comprador paga una prima por ese derecho."
+1	
+frente	"¿Por qué la volatilidad de precios es especialmente grave en agricultura?"
+reverso	"Porque los productores no pueden ajustar la producción rápidamente (ciclos biológicos largos). Los ciclos biológicos (siembra a cosecha = meses/años) impiden ajustar la oferta rápidamente, amplificando la volatilidad. El agricultor decide producir a un precio y vende a otro."
+2	
+frente	"¿Qué herramientas de mercado existen para gestionar la volatilidad de precios?"
+reverso	"Contratos de futuros y opciones. Los futuros y las opciones permiten fijar precios o protegerse de caídas. Los seguros agrarios cubren riesgo de producción, NO de mercado."
+3	
+frente	"¿Por qué la volatilidad de precios es especialmente grave en agricultura?"
+reverso	"Los ciclos biológicos largos impiden ajustar la producción rápidamente. Los ciclos biológicos (siembra a cosecha = meses/años) impiden ajustar la oferta rápidamente, amplificando la volatilidad."
+4	
+frente	"¿Qué herramientas de mercado existen contra la volatilidad de precios?"
+reverso	"Contratos de futuros y opciones. Futuros y opciones permiten fijar precios o protegerse de caídas. Los seguros cubren producción, NO mercado."
+desarrollo	[]
+9	
+categoria	"Politica Agraria"
+subcategoria	"Datos por sector"
+test	
+0	
+pregunta	"España: mayor superficie de viñedo pero 3er productor. ¿Por qué?"
+opciones	
+0	"Superficie abandonada"
+1	"Conversión ecológica masiva"
+2	"Rendimientos muy bajos"
+3	"Exporta uva en fresco"
+correcta	2
+1	
+pregunta	"¿Dónde se concentra el 99% de la producción de tabaco?"
+opciones	
+0	"Valencia"
+1	"Cáceres (Extremadura)"
+2	"Canarias"
+3	"Sevilla"
+correcta	1
+2	
+pregunta	"¿Cuál es el sistema de producción mayoritario en porcino?"
+opciones	
+0	"Mixto 50-50"
+1	"Extensivo en dehesa"
+2	"Intensivo (80%)"
+3	"Ecológico certificado"
+correcta	2
+3	
+pregunta	"¿En qué tres CCAA se concentra el 75% de la ayuda ISFyH?"
+opciones	
+0	"Andalucía, Murcia y C. Valenciana"
+1	"Cataluña, Aragón y Navarra"
+2	"Murcia, Almería y Valencia"
+3	"Andalucía, CLM y Extremadura"
+correcta	0
+4	
+pregunta	"¿Qué porcentaje del arroz mundial cruza una frontera?"
+opciones	
+0	"~50%"
+1	">80%"
+2	"~30%"
+3	"11% (mercado fino)"
+correcta	3
+5	
+pregunta	"¿Qué subsector del vacuno recibe ayuda asociada?"
+opciones	
+0	"Cebo intensivo (cebaderos)"
+1	"Cría extensiva (vacas nodrizas)"
+2	"Ambos"
+3	"Ninguno"
+correcta	1
+6	
+pregunta	"El algodón español se produce en una sola CCAA. ¿Cuál?"
+opciones	
+0	"Andalucía (Sevilla y Cádiz)"
+1	"Murcia"
+2	"Extremadura"
+3	"CLM"
+correcta	0
+7	
+pregunta	"¿Qué es CETARSA?"
+opciones	
+0	"Cooperativa de tabacaleros"
+1	"Interprofesional del tabaco"
+2	"Empresa pública (SEPI) de primera transformación de tabaco"
+3	"Federación de regantes"
+correcta	2
+8	
+pregunta	"¿Cuál es la DOP más conocida de arroz en España?"
+opciones	
+0	"Arroz de Pals"
+1	"Bomba de Calasparra"
+2	"Arroz de Valencia"
+3	"Arroz del Delta del Ebro"
+correcta	1
+9	
+pregunta	"¿Cuáles son los dos tipos principales de arroz en el comercio internacional?"
+opciones	
+0	"Índica (grano largo) y Japónica (grano redondo)"
+1	"Índica y Basmati"
+2	"Blanco e integral"
+3	"Largo y salvaje"
+correcta	0
+10	
+pregunta	"¿Cuánta superficie de olivar tiene España?"
+opciones	
+0	"~2,8 millones de hectáreas"
+1	"1 millón de ha"
+2	"5 millones de ha"
+3	"500.000 ha"
+correcta	0
+11	
+pregunta	"¿Cuánta superficie de CLM está dedicada a frutos de cáscara respecto al total nacional?"
+opciones	
+0	"50%"
+1	"29%"
+2	"75%"
+3	"5%"
+correcta	1
+12	
+pregunta	"¿Cuáles son los eslabones de la cadena porcina?"
+opciones	
+0	"Ganadero → Restaurante"
+1	"Pienso → Engorde → Venta directa"
+2	"Integradoras → Matadero → Salas de despiece → Comercializadoras"
+3	"Granja → Supermercado"
+correcta	2
+13	
+pregunta	"¿Cuál es el grado de autoabastecimiento de España en vacuno?"
+opciones	
+0	"100% exacto"
+1	"113% (es excedentaria)"
+2	"200%"
+3	"50% (muy deficitaria)"
+correcta	1
+14	
+pregunta	"¿Qué dos subsectores forman el vacuno de carne?"
+opciones	
+0	"Solo cebo industrial"
+1	"Cría (extensiva, vacas nodrizas) y Cebo (intensivo, cebaderos)"
+2	"Leche y carne"
+3	"Extensivo y ecológico"
+correcta	1
+15	
+pregunta	"¿Cuántas colmenas tiene España y qué posición ocupa en la UE?"
+opciones	
+0	"~2,78 millones, nº 1 de la UE"
+1	"1 millón, 3º de la UE"
+2	"5 millones, 2º de la UE"
+3	"500.000, 5º de la UE"
+correcta	0
+16	
+pregunta	"¿Cuántas empresas azucareras principales tiene España?"
+opciones	
+0	"Diez grandes fábricas"
+1	"Solo una: Azucarera"
+2	"Dos: AB Azucarera Iberia y ACOR"
+3	"Ninguna, importa todo"
+correcta	2
+17	
+pregunta	"España es el nº 1 de la UE en exportación de FyH. ¿Cuál es el saldo comercial?"
+opciones	
+0	"Equilibrado: 0"
+1	"Positivo: +1.000 M€"
+2	"Positivo: +13.924 M€"
+3	"Negativo: -5.000 M€"
+correcta	2
+18	
+pregunta	"¿Cuál es la producción aproximada de FyH en España?"
+opciones	
+0	"~6,7 millones de toneladas"
+1	"~12,3 millones de toneladas"
+2	"~27,5 millones de toneladas"
+3	"~45,8 millones de toneladas"
+correcta	2
+19	
+pregunta	"¿Qué porcentaje del vino español tiene DOP?"
+opciones	
+0	"75%"
+1	"50%"
+2	"Solo el 15%"
+3	"90%"
+correcta	2
+20	
+pregunta	"¿Cuál es el precio medio del vino con DOP vs sin DOP?"
+opciones	
+0	"DOP: ~8,3 €/l vs Sin DOP: ~1,8 €/l"
+1	"DOP: 20 €/l vs Sin DOP: 5 €/l"
+2	"Son iguales"
+3	"DOP: 2 €/l vs Sin DOP: 1,5 €/l"
+correcta	0
+21	
+pregunta	"¿Qué porcentaje de las existencias de vino español se vende a granel?"
+opciones	
+0	"20%"
+1	"50%"
+2	"77%"
+3	"95%"
+correcta	2
+22	
+pregunta	"España es el 2º productor de algodón de la UE. ¿Quién es el primero?"
+opciones	
+0	"Grecia"
+1	"Italia"
+2	"Francia"
+3	"Portugal"
+correcta	0
+23	
+pregunta	"¿Qué IGPs tiene la región de CLM en frutos de cáscara?"
+opciones	
+0	"IGP Avellana de Reus"
+1	"Solo DOP Nueces de Nerpio"
+2	"IGP Mazapán de Toledo y futura IGP Pistacho de CLM"
+3	"Ninguna"
+correcta	2
+24	
+pregunta	"¿Qué superficie aproximada de viñedo tiene España?"
+opciones	
+0	"~200.000 ha"
+1	"~500.000 ha"
+2	"~2 millones de ha"
+3	"~918.594 ha"
+correcta	3
+25	
+pregunta	"¿Qué porcentaje de las explotaciones de viñedo son menores de 0,5 ha?"
+opciones	
+0	"90%"
+1	"20%"
+2	"70%"
+3	"50%"
+correcta	2
+26	
+pregunta	"¿Qué porcentaje de titulares de viñedo tienen más de 65 años?"
+opciones	
+0	"35%"
+1	"10%"
+2	"50%"
+3	"5%"
+correcta	0
+27	
+pregunta	"¿Cuál es la producción aproximada de vino en España?"
+opciones	
+0	"~10 Mhl"
+1	"~30 millones de hectolitros"
+2	"~100 Mhl"
+3	"~50 Mhl"
+correcta	1
+28	
+pregunta	"¿Cuánto vale aproximadamente la ISV para el vino?"
+opciones	
+0	"~50 M€/año"
+1	"~500 M€/año"
+2	"~1.000 M€/año"
+3	"~202,1 M€/año"
+correcta	3
+29	
+pregunta	"CLM tiene solo 11 organizaciones de productores en FyH. ¿Qué porcentaje de la ayuda ISFyH recibe?"
+opciones	
+0	"25%"
+1	"50%"
+2	"Solo el 2%"
+3	"10%"
+correcta	2
+30	
+pregunta	"El déficit de cacao supera las 450.000 toneladas. ¿Qué significa esto?"
+opciones	
+0	"Se produce más del que se consume"
+1	"Solo es un problema de transporte"
+2	"Se consume más cacao del que se produce a nivel mundial"
+3	"Las existencias están al máximo"
+correcta	2
+31	
+pregunta	"¿Qué DOPs de aceite de oliva tiene la región de CLM?"
+opciones	
+0	"Montes de Toledo y Alcarria, entre otras"
+1	"Solo Priego de Córdoba"
+2	"Ninguna"
+3	"Solo Sierra Mágina"
+correcta	0
+32	
+pregunta	"¿Cuánta superficie de olivar tiene CLM?"
+opciones	
+0	"~50.000 ha"
+1	"~460.000 ha"
+2	"~100.000 ha"
+3	"~1 millón de ha"
+correcta	1
+33	
+pregunta	"¿Qué porcentaje de España aporta a las exportaciones porcinas de la UE?"
+opciones	
+0	"10%"
+1	"90%"
+2	"20%"
+3	"65%"
+correcta	3
+34	
+pregunta	"¿Cuántas DOPs tiene el vino español aproximadamente?"
+opciones	
+0	"Solo 10"
+1	"Más de 90"
+2	"Unas 30"
+3	"Más de 200"
+correcta	1
+35	
+pregunta	"La remolacha azucarera tiene ayuda asociada en la PAC. ¿Verdadero o falso?"
+opciones	
+0	"Falso, solo tiene almacenamiento privado"
+1	"Falso, no recibe ninguna ayuda"
+2	"Verdadero"
+3	"Falso, solo tiene FEADER"
+correcta	2
+36	
+pregunta	"¿Qué OCM regula la mayoría de los sectores agrícolas en la UE?"
+opciones	
+0	"Cada sector tiene su propia OCM separada"
+1	"No existe OCM"
+2	"La OCM se abolió en 2015"
+3	"La OCM única (Reglamento 1308/2013)"
+correcta	3
+37	
+pregunta	"¿Qué papel juegan las 'integradoras' en el porcino?"
+opciones	
+0	"Son grandes grupos empresariales que coordinan todo el proceso productivo"
+1	"Son ONG del sector"
+2	"Son cooperativas de consumidores"
+3	"Son organismos públicos reguladores"
+correcta	0
+38	
+pregunta	"¿Cuál es la posición de España como productor de FyH en la UE?"
+opciones	
+0	"Nº 5 de la UE"
+1	"Nº 2 de la UE"
+2	"Nº 3 de la UE"
+3	"Nº 1 de la UE (25% del total)"
+correcta	3
+39	
+pregunta	"¿Qué es SEPI y qué relación tiene con CETARSA?"
+opciones	
+0	"Sociedad Estatal de Participaciones Industriales: CETARSA es empresa pública adscrita a ella"
+1	"Sindicato de trabajadores del tabaco"
+2	"Seguro Especial para Industria"
+3	"Sistema de Evaluación de Producción Industrial"
+correcta	0
+40	
+pregunta	"España tiene un ligero déficit comercial en frutos de cáscara. ¿Qué indica esto?"
+opciones	
+0	"Exporta mucho más de lo que importa"
+1	"No comercia frutos de cáscara"
+2	"Importa algo más de lo que exporta, pese a ser gran productor"
+3	"Tiene superávit enorme"
+correcta	2
+41	
+pregunta	"¿Cuántos subieron los costes de producción en el sector COP según la crisis reciente?"
+opciones	
+0	"21,6%"
+1	"3,7%"
+2	"8,3%"
+3	"45,2%"
+correcta	0
+42	
+pregunta	"¿Qué es SEPI y qué relación tiene con CETARSA?"
+opciones	
+0	"Sociedad Estatal de Participaciones Industriales: CETARSA es empresa pública adscrita"
+1	"Sindicato de tabacaleros"
+2	"Seguro Especial para Industria"
+3	"Sistema de Evaluación Industrial"
+correcta	0
+43	
+pregunta	"¿Cuál es el grado de autoabastecimiento de España en vacuno?"
+opciones	
+0	"100% exacto"
+1	"113% (es excedentaria)"
+2	"200%"
+3	"50% (muy deficitaria)"
+correcta	1
+44	
+pregunta	"¿Cuántas colmenas tiene España y qué posición ocupa en la UE?"
+opciones	
+0	"~2,78 millones, nº 1 de la UE"
+1	"1 millón, 3º de la UE"
+2	"5 millones, 2º de la UE"
+3	"500.000, 5º de la UE"
+correcta	0
+45	
+pregunta	"¿Cuántas DOPs tiene el vino español aproximadamente?"
+opciones	
+0	"Solo 10"
+1	"Más de 90"
+2	"Unas 30"
+3	"Más de 200"
+correcta	1
+46	
+pregunta	"¿Cuál es la posición de España como productor de FyH en la UE?"
+opciones	
+0	"Nº 5 de la UE"
+1	"Nº 2 de la UE"
+2	"Nº 3 de la UE"
+3	"Nº 1 de la UE (25% del total)"
+correcta	3
+47	
+pregunta	"¿Cuántas empresas azucareras principales tiene España?"
+opciones	
+0	"Diez grandes fábricas"
+1	"Solo una"
+2	"Dos: AB Azucarera Iberia y ACOR"
+3	"Ninguna, importa todo"
+correcta	2
+48	
+pregunta	"¿Qué porcentaje del vino español tiene DOP?"
+opciones	
+0	"75%"
+1	"50%"
+2	"Solo el 15%"
+3	"90%"
+correcta	2
+49	
+pregunta	"¿Cuál es el saldo comercial de España en FyH?"
+opciones	
+0	"Positivo: +1.000 M€"
+1	"Negativo: -5.000 M€"
+2	"Equilibrado: 0"
+3	"Positivo: +13.924 M€"
+correcta	3
+50	
+pregunta	"¿Qué papel juegan las 'integradoras' en el porcino?"
+opciones	
+0	"Grandes grupos que coordinan todo el proceso productivo"
+1	"ONG del sector"
+2	"Cooperativas de consumidores"
+3	"Organismos públicos"
+correcta	0
+51	
+pregunta	"¿Qué dos subsectores forman el vacuno de carne?"
+opciones	
+0	"Solo cebo industrial"
+1	"Cría (extensiva, vacas nodrizas) y Cebo (intensivo, cebaderos)"
+2	"Leche y carne"
+3	"Extensivo y ecológico"
+correcta	1
+52	
+pregunta	"¿La remolacha azucarera tiene ayuda asociada en la PAC?"
+opciones	
+0	"Sí"
+1	"No, no recibe ayuda"
+2	"Solo FEADER"
+3	"No, solo almacenamiento privado"
+correcta	0
+53	
+pregunta	"¿Dónde se concentra la producción mundial de cacao?"
+opciones	
+0	"América Central"
+1	"América del Sur"
+2	"Sudeste Asiático"
+3	"África Occidental (Costa de Marfil, Ghana)"
+correcta	3
+54	
+pregunta	"CLM tiene solo 11 OP de FyH. ¿Qué porcentaje de la ayuda ISFyH recibe?"
+opciones	
+0	"50%"
+1	"Solo el 2%"
+2	"25%"
+3	"10%"
+correcta	1
+flashcards	
+0	
+frente	"España: mayor superficie de viñedo pero 3er productor. ¿Por qué?"
+reverso	"Rendimientos muy bajos. Mayor superficie (918.594 ha) pero 3er productor (~30M hl) por bajos rendimientos. 70% explotaciones <0,5 ha, 35% titulares >65."
+1	
+frente	"¿Dónde se concentra el 99% de la producción de tabaco?"
+reverso	"Cáceres (Extremadura). 99% en Cáceres. CETARSA (empresa pública, SEPI) hace primera transformación."
+2	
+frente	"¿Cuál es el sistema de producción mayoritario en porcino?"
+reverso	"Intensivo (80%). 80% intensivo (capa blanca). Ibérico = extensivo en dehesa. España = 65% exportaciones porcinas UE."
+3	
+frente	"¿En qué tres CCAA se concentra el 75% de la ayuda ISFyH?"
+reverso	"Andalucía, Murcia y C. Valenciana. Andalucía, Murcia y C. Valenciana = 75%. España: 1er perceptor UE de ISFyH (33%). CLM solo 2%."
+4	
+frente	"¿Qué porcentaje del arroz mundial cruza una frontera?"
+reverso	"11% (mercado fino). Solo 11%, mercado fino, muy sensible a perturbaciones. India domina exportaciones (~30,8%)."
+5	
+frente	"¿Qué subsector del vacuno recibe ayuda asociada?"
+reverso	"Cría extensiva (vacas nodrizas). Ayuda asociada al vacuno extensivo (nodrizas): 186,6 M€. Cebo intensivo NO."
+6	
+frente	"El algodón español se produce en una sola CCAA. ¿Cuál?"
+reverso	"Andalucía (Sevilla y Cádiz). 100% en Andalucía (Sevilla y Cádiz), ~60.000 ha. 2º UE tras Grecia."
+7	
+frente	"¿Qué es CETARSA?"
+reverso	"Empresa pública (SEPI) de primera transformación de tabaco. CETARSA = Compañía Española de Tabaco en Rama, S.A. Empresa pública adscrita a SEPI. Hace la primera transformación del 99% del tabaco español."
+8	
+frente	"¿Cuál es la DOP más conocida de arroz en España?"
+reverso	"Bomba de Calasparra. La DOP más conocida es Arroz de Calasparra (variedad Bomba). Es arroz tipo japónica, premium."
+9	
+frente	"¿Cuáles son los dos tipos principales de arroz en el comercio internacional?"
+reverso	"Índica (grano largo) y Japónica (grano redondo). Índica (grano largo, el más comercializado internacionalmente) y Japónica (grano redondo, como el Bomba). España produce ambos."
+10	
+frente	"¿Cuánta superficie de olivar tiene España?"
+reverso	"~2,8 millones de hectáreas. España: 2,8 M ha de olivar, primer productor mundial de aceite de oliva."
+11	
+frente	"¿Cuánta superficie de CLM está dedicada a frutos de cáscara respecto al total nacional?"
+reverso	"29%. CLM aporta el 29% de la superficie de frutos de cáscara de España."
+12	
+frente	"¿Cuáles son los eslabones de la cadena porcina?"
+reverso	"Integradoras → Matadero → Salas de despiece → Comercializadoras. La cadena porcina: integradoras (grandes grupos), matadero, salas de despiece y comercializadoras. Las integradoras coordinan todo el proceso."
+13	
+frente	"¿Cuál es el grado de autoabastecimiento de España en vacuno?"
+reverso	"113% (es excedentaria). Autoabastecimiento del 113%: España produce más vacuno del que consume, necesita exportar. 3er productor UE."
+14	
+frente	"¿Qué dos subsectores forman el vacuno de carne?"
+reverso	"Cría (extensiva, vacas nodrizas) y Cebo (intensivo, cebaderos). Cría = extensiva con vacas nodrizas (recibe ayuda asociada). Cebo = intensivo en cebaderos (NO recibe ayuda asociada)."
+15	
+frente	"¿Cuántas colmenas tiene España y qué posición ocupa en la UE?"
+reverso	"~2,78 millones, nº 1 de la UE. España: ~2,78 millones de colmenas, nº 1 de la UE en apicultura."
+16	
+frente	"¿Cuántas empresas azucareras principales tiene España?"
+reverso	"Dos: AB Azucarera Iberia y ACOR. AB Azucarera Iberia (multinacional British Sugar / ABF) y ACOR (cooperativa). Son las dos principales."
+17	
+frente	"España es el nº 1 de la UE en exportación de FyH. ¿Cuál es el saldo comercial?"
+reverso	"Positivo: +13.924 M€. España: 1er exportador UE y 2º mundial de FyH, con saldo positivo de +13.924 M€."
+18	
+frente	"¿Cuál es la producción aproximada de FyH en España?"
+reverso	"~27,5 millones de toneladas. Producción: ~27,5 Mt. Superficie: ~949.353 ha. España: 1er productor UE (25% del total UE)."
+19	
+frente	"¿Qué porcentaje del vino español tiene DOP?"
+reverso	"Solo el 15%. Solo el 15% del vino español tiene DOP. El resto es vino sin indicación geográfica, vendido mayormente a granel."
+20	
+frente	"¿Cuál es el precio medio del vino con DOP vs sin DOP?"
+reverso	"DOP: ~8,3 €/l vs Sin DOP: ~1,8 €/l. DOP = ~8,3 €/l frente a ~1,8 €/l sin DOP. La diferenciación por calidad multiplica por 4-5 el valor."
+21	
+frente	"¿Qué porcentaje de las existencias de vino español se vende a granel?"
+reverso	"77%. El 77% de las existencias de vino son a granel, y ~60% de las exportaciones también. Es el principal problema de valor del sector."
+22	
+frente	"España es el 2º productor de algodón de la UE. ¿Quién es el primero?"
+reverso	"Grecia. Grecia es el primer productor de algodón de la UE. España es el segundo, con ~60.000 ha, 100% en Andalucía."
+23	
+frente	"¿Qué IGPs tiene la región de CLM en frutos de cáscara?"
+reverso	"IGP Mazapán de Toledo y futura IGP Pistacho de CLM. CLM tiene la IGP Mazapán de Toledo y en tramitación la futura IGP Pistacho de CLM. La DOP Nueces de Nerpio está en Albacete."
+24	
+frente	"¿Qué superficie aproximada de viñedo tiene España?"
+reverso	"~918.594 ha. ~918.594 ha, la mayor del mundo. Pero es solo 3er productor por bajos rendimientos. Francia e Italia producen más con menos superficie."
+25	
+frente	"¿Qué porcentaje de las explotaciones de viñedo son menores de 0,5 ha?"
+reverso	"70%. El 70% de las explotaciones son <0,5 ha. Sector extremadamente atomizado. Es una de las causas de los bajos rendimientos."
+26	
+frente	"¿Qué porcentaje de titulares de viñedo tienen más de 65 años?"
+reverso	"35%. El 35% de los titulares de viñedo tienen >65 años. Grave problema de relevo generacional."
+27	
+frente	"¿Cuál es la producción aproximada de vino en España?"
+reverso	"~30 millones de hectolitros. ~30 Mhl, 3er productor mundial tras Italia y Francia, pese a tener la mayor superficie."
+28	
+frente	"¿Cuánto vale aproximadamente la ISV para el vino?"
+reverso	"~202,1 M€/año. La ISV (Intervención Sectorial Vitivinícola) tiene un presupuesto de ~202,1 M€/año para España."
+29	
+frente	"CLM tiene solo 11 organizaciones de productores en FyH. ¿Qué porcentaje de la ayuda ISFyH recibe?"
+reverso	"Solo el 2%. CLM solo recibe el 2% de la ayuda ISFyH, pese a su gran superficie agraria. Las OPFH están poco desarrolladas en la región."
+30	
+frente	"El déficit de cacao supera las 450.000 toneladas. ¿Qué significa esto?"
+reverso	"Se consume más cacao del que se produce a nivel mundial. Déficit histórico >450.000 t: la demanda supera la producción, agotando existencias. Presiona precios al alza y fuerza reduflación y CBE."
+31	
+frente	"¿Qué DOPs de aceite de oliva tiene la región de CLM?"
+reverso	"Montes de Toledo y Alcarria, entre otras. CLM tiene DOPs como Montes de Toledo y Aceite de la Alcarria. CLM tiene ~460.000 ha de olivar."
+32	
+frente	"¿Cuánta superficie de olivar tiene CLM?"
+reverso	"~460.000 ha. CLM: ~460.000 ha de olivar. España en total: ~2,8 M ha."
+33	
+frente	"¿Qué porcentaje de España aporta a las exportaciones porcinas de la UE?"
+reverso	"65%. España = 65% de las exportaciones porcinas de la UE. Es el mayor exportador del bloque."
+34	
+frente	"¿Cuántas DOPs tiene el vino español aproximadamente?"
+reverso	"Más de 90. España tiene más de 90 DOPs e IGPs de vino, pero la gran mayoría de producción sigue siendo a granel sin indicación geográfica."
+35	
+frente	"La remolacha azucarera tiene ayuda asociada en la PAC. ¿Verdadero o falso?"
+reverso	"Verdadero. La remolacha/azúcar tiene ayuda asociada de la PAC, además de almacenamiento privado."
+36	
+frente	"¿Qué OCM regula la mayoría de los sectores agrícolas en la UE?"
+reverso	"La OCM única (Reglamento 1308/2013). La OCM única (Reg. 1308/2013) integra la regulación de mercados de la mayoría de productos agrícolas en un solo marco. El algodón no está en su Anexo I."
+37	
+frente	"¿Qué papel juegan las 'integradoras' en el porcino?"
+reverso	"Son grandes grupos empresariales que coordinan todo el proceso productivo. Las integradoras son grandes empresas (como El Pozo, Coren, etc.) que coordinan la producción, suministrando pienso y animales al ganadero, que les devuelve cerdos cebados."
+38	
+frente	"¿Cuál es la posición de España como productor de FyH en la UE?"
+reverso	"Nº 1 de la UE (25% del total). España: 1er productor de la UE de FyH (25% del total), también 1er exportador UE y 2º del mundo."
+39	
+frente	"¿Qué es SEPI y qué relación tiene con CETARSA?"
+reverso	"Sociedad Estatal de Participaciones Industriales: CETARSA es empresa pública adscrita a ella. SEPI = Sociedad Estatal de Participaciones Industriales. CETARSA es empresa pública perteneciente a SEPI."
+40	
+frente	"España tiene un ligero déficit comercial en frutos de cáscara. ¿Qué indica esto?"
+reverso	"Importa algo más de lo que exporta, pese a ser gran productor. España tiene un ligero déficit comercial en frutos de cáscara, importando más de lo que exporta, especialmente por la competencia californiana."
+41	
+frente	"¿Cuántos subieron los costes de producción en el sector COP según la crisis reciente?"
+reverso	"21,6%. Los costes de producción subieron un 21,6% en la crisis reciente (energía, fertilizantes, gasóleo). Es un dato clave: el margen desaparece sin la PAC."
+42	
+frente	"¿Qué es SEPI y qué relación tiene con CETARSA?"
+reverso	"Sociedad Estatal de Participaciones Industriales: CETARSA es empresa pública adscrita. SEPI = Sociedad Estatal de Participaciones Industriales. CETARSA es empresa pública perteneciente a SEPI."
+43	
+frente	"¿Cuál es el grado de autoabastecimiento de España en vacuno?"
+reverso	"113% (es excedentaria). Autoabastecimiento del 113%: produce más del que consume, necesita exportar. 3er productor UE."
+44	
+frente	"¿Cuántas colmenas tiene España y qué posición ocupa en la UE?"
+reverso	"~2,78 millones, nº 1 de la UE. España: ~2,78 millones de colmenas, nº 1 de la UE en apicultura."
+45	
+frente	"¿Cuántas DOPs tiene el vino español aproximadamente?"
+reverso	"Más de 90. España tiene más de 90 DOPs e IGPs de vino, pero la mayoría de producción sigue a granel sin indicación geográfica."
+46	
+frente	"¿Cuál es la posición de España como productor de FyH en la UE?"
+reverso	"Nº 1 de la UE (25% del total). España: 1er productor de la UE de FyH (25% del total), 1er exportador UE y 2º del mundo."
+47	
+frente	"¿Cuántas empresas azucareras principales tiene España?"
+reverso	"Dos: AB Azucarera Iberia y ACOR. AB Azucarera Iberia (multinacional British Sugar / ABF) y ACOR (cooperativa). Son las dos principales."
+48	
+frente	"¿Qué porcentaje del vino español tiene DOP?"
+reverso	"Solo el 15%. Solo el 15%. El resto es vino sin indicación geográfica, vendido mayormente a granel (77% de existencias)."
+49	
+frente	"¿Cuál es el saldo comercial de España en FyH?"
+reverso	"Positivo: +13.924 M€. 1er exportador UE y 2º mundial, con saldo positivo de +13.924 M€."
+50	
+frente	"¿Qué papel juegan las 'integradoras' en el porcino?"
+reverso	"Grandes grupos que coordinan todo el proceso productivo. Las integradoras (El Pozo, Coren, etc.) coordinan la producción: suministran pienso y animales al ganadero, que devuelve cerdos cebados."
+51	
+frente	"¿Qué dos subsectores forman el vacuno de carne?"
+reverso	"Cría (extensiva, vacas nodrizas) y Cebo (intensivo, cebaderos). Cría = extensiva con vacas nodrizas (recibe ayuda asociada). Cebo = intensivo en cebaderos (NO recibe)."
+52	
+frente	"¿La remolacha azucarera tiene ayuda asociada en la PAC?"
+reverso	"Sí. La remolacha/azúcar sí tiene ayuda asociada de la PAC, además de almacenamiento privado."
+53	
+frente	"¿Dónde se concentra la producción mundial de cacao?"
+reverso	"África Occidental (Costa de Marfil, Ghana). Producción hiperconcentrada en África Occidental, lo que genera vulnerabilidad ante perturbaciones climáticas o políticas."
+54	
+frente	"CLM tiene solo 11 OP de FyH. ¿Qué porcentaje de la ayuda ISFyH recibe?"
+reverso	"Solo el 2%. CLM solo recibe el 2% de la ISFyH, pese a su gran superficie agraria. Las OPFH están poco desarrolladas."
+desarrollo	[]
+0
