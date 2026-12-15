@@ -1,6 +1,6 @@
 {
-  "name": "EstudioApp",
-  "short_name": "EstudioApp",
+  "name": "MichiStudio",
+  "short_name": "MichiStudio",
   "description": "App de estudio offline: test, flashcards y desarrollo",
   "start_url": "./index.html",
   "display": "standalone",

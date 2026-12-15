@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#1a1a2e">
 <link rel="manifest" href="manifest.json">
-<title>EstudioApp</title>
+<title>MichiStudio</title>
 <style>
 :root {
   --bg-primary: rgba(26,26,46,0.88);
@@ -370,7 +370,7 @@ input[type="file"] { display:none; }
   <div class="header">
     <div class="header-left">
       <button class="header-btn back-btn" id="backBtn" onclick="goBack()">←</button>
-      <h1 id="headerTitle">EstudioApp</h1>
+      <h1 id="headerTitle">MichiStudio</h1>
     </div>
     <div style="display:flex;gap:4px;">
       <button class="header-btn" id="settingsBtn" onclick="showView('settings')">⚙️</button>
@@ -382,7 +382,7 @@ input[type="file"] { display:none; }
 
 <script>
 // ===================== DATABASE =====================
-const DB_NAME = 'EstudioAppDB';
+const DB_NAME = 'MichiStudioDB';
 const DB_VERSION = 1;
 let db;
 
@@ -509,13 +509,13 @@ function updateHeader() {
   backBtn.style.display = view === 'home' ? 'none' : 'flex';
   
   const titles = {
-    home:'EstudioApp', settings:'Ajustes',
+    home:'MichiStudio', settings:'Ajustes',
     'cat-test':'Test', 'cat-flashcards':'Flashcards', 'cat-desarrollo':'Desarrollo',
     quiz:'Test', flashcard:'Flashcards', desarrollo:'Desarrollo',
     'quiz-result':'Resultado', 'dev-result':'Exportar respuestas',
     stats:'Estadisticas', 'manage-cats':'Gestionar categorias'
   };
-  title.textContent = titles[view] || 'EstudioApp';
+  title.textContent = titles[view] || 'MichiStudio';
 }
 
 // ===================== RENDER =====================
@@ -1130,12 +1130,12 @@ async function handleFileImport(input) {
 }
 
 async function importData(data) {
-  // Expected format:
-  // { categoria: "...", subcategoria: "..." (optional),
-  //   test: [{pregunta, opciones:[], correcta:index}],
-  //   flashcards: [{frente, reverso}],
-  //   desarrollo: [{pregunta}] }
-  
+  // Accepts a single object or an array of objects
+  if (Array.isArray(data)) {
+    for (const item of data) await importData(item);
+    return;
+  }
+
   if (!data.categoria) throw new Error('Falta el campo "categoria"');
   
   const categories = await dbGetAll('categories');
@@ -1202,6 +1202,10 @@ async function renderSettings(c) {
       </div>
       <div class="setting-item" onclick="showView('manage-cats')">
         <span class="setting-label">📂 Gestionar categorias</span>
+        <span class="setting-icon">→</span>
+      </div>
+      <div class="setting-item" onclick="forceSyncRepo()">
+        <span class="setting-label">🔄 Sincronizar desde el repo</span>
         <span class="setting-icon">→</span>
       </div>
       <div class="setting-item" onclick="changeBg()">
@@ -1445,15 +1449,77 @@ function showConfirm(msg, onYes) {
 }
 
 // ===================== INIT =====================
+// ===================== REPO SYNC =====================
+async function syncFromRepo() {
+  // Reads /datos/ contents via GitHub API - no index.json needed
+  try {
+    const loc = location.hostname;
+    const path = location.pathname.split('/').filter(Boolean);
+    if (!loc.endsWith('.github.io') || path.length === 0) return;
+
+    const user = loc.replace('.github.io', '');
+    const repo = path[0];
+    const apiUrl = 'https://api.github.com/repos/' + user + '/' + repo + '/contents/datos';
+
+    const resp = await fetch(apiUrl, { cache: 'no-cache' });
+    if (!resp.ok) return;
+
+    const files = await resp.json();
+    if (!Array.isArray(files)) return;
+
+    const jsonFiles = files.filter(f => f.name.endsWith('.json') && f.type === 'file');
+
+    // Track by name + sha so updated files also re-import
+    const imported = await dbGet('settings', 'importedRepoFiles');
+    const importedMap = imported?.value || {};
+
+    let newCount = 0;
+    const updatedMap = { ...importedMap };
+    const base = location.href.substring(0, location.href.lastIndexOf('/') + 1);
+
+    for (const file of jsonFiles) {
+      if (importedMap[file.name] === file.sha) continue;
+
+      try {
+        const fileResp = await fetch(base + 'datos/' + file.name, { cache: 'no-cache' });
+        if (!fileResp.ok) continue;
+        const data = await fileResp.json();
+        await importData(data);
+        updatedMap[file.name] = file.sha;
+        newCount++;
+      } catch(e) {
+        console.warn('Error importing ' + file.name, e);
+      }
+    }
+
+    if (newCount > 0) {
+      await dbPut('settings', { key: 'importedRepoFiles', value: updatedMap });
+      toast(newCount + ' archivo' + (newCount > 1 ? 's' : '') + ' nuevo' + (newCount > 1 ? 's' : '') + ' del repo');
+      if (viewStack[viewStack.length-1] === 'home') renderView('home');
+    }
+  } catch(e) {
+    // Network error, offline, etc.
+  }
+}
+
+async function forceSyncRepo() {
+  await dbPut('settings', { key: 'importedRepoFiles', value: {} });
+  toast('Buscando archivos nuevos...');
+  await syncFromRepo();
+}
+
 async function init() {
   await openDB();
   await loadBg();
   renderView('home');
-  
+
   // Register service worker
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('sw.js').catch(()=>{});
   }
+
+  // Try to sync from repo (non-blocking)
+  syncFromRepo();
 }
 
 // Hide FAB when not in category view
